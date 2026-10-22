@@ -51,6 +51,8 @@ The UA/WN comparison spans 123 shared routes and 261 strata. The resulting point
 
 ## Tableau dashboards and deliverables
 
+[View the three interactive January dashboards on Tableau Public](https://public.tableau.com/app/profile/nihira.sharma/viz/AirlineOperationsJanuary2025/01OperationsOverview). Use the tabs to switch between Operations Overview, Disruption Hotspots, and Delay Diagnostics.
+
 The analytics handoff includes a reproducible acquisition/preparation pipeline, ten reconciled SQL result exports, explicit denominator definitions, static figures, source/quality metadata, and a [Tableau build guide](../../docs/tableau_guide.md). The project owner has authored three dashboards in the [downloadable January workbook](https://github.com/Nihira11/airline-operations-analytics/raw/refs/heads/main/tableau/Airline%20Operations%20January%202025.twbx), which includes its data extract and images. View the screenshots of [Operations Overview](dashboard_screenshots/01-operations-overview.png), [Disruption Hotspots](dashboard_screenshots/02-disruption-hotspots.png), and [Delay Diagnostics](dashboard_screenshots/03-delay-diagnostics.png). The static figures earlier in this case study are separate SQL-analysis outputs. Final interaction and package reopen checks remain in the [Tableau progress notes](../../docs/tableau_progress.md).
 
 The main limits are the single-month reporting scope, observational comparisons, and lack of passenger, financial, independent weather, or operational-log data. No measured business improvement or predictive performance is claimed.

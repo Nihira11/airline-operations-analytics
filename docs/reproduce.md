@@ -49,7 +49,7 @@ With no filters applied, expected results are 539,747 scheduled flights; 522,269
 .venv/bin/python src/verify_release.py
 ```
 
-The verifier checks source/output checksums, SQL/preparation fingerprints, the January outcome partition, required report files, and local document links. It reports the analytics status separately from the unfinished Tableau dashboard. It does not open Tableau, inspect screenshots, or assert successful publication.
+The verifier checks source/output checksums, SQL/preparation fingerprints, the January outcome partition, required report files, and local document links. It reports the analytics status separately from the user-managed Tableau workbook. It does not open Tableau, inspect screenshots, or assert successful publication.
 
 ## Recover from a failure
 
@@ -61,4 +61,4 @@ The verifier checks source/output checksums, SQL/preparation fingerprints, the J
 
 ## Finish the portfolio release
 
-Open `tableau/Airline Operations January 2025.twbx` in Tableau; the package contains the January extract and dashboard images. Compare its unfiltered and filtered views with the guide's checkpoints. The [three portfolio screenshots](../reports/2025-01/dashboard_screenshots/) are already included. Follow the [Tableau progress notes](tableau_progress.md) for the remaining interaction and package reopen checks. If publishing to Tableau Public, add the actual live link to the README and case study. The workbook download on GitHub and the static previews do not establish Tableau Public publication.
+Open `tableau/Airline Operations January 2025.twbx` in Tableau; the package contains the January extract and dashboard images. Compare its unfiltered and filtered views with the guide's checkpoints. The [three portfolio screenshots](../reports/2025-01/dashboard_screenshots/) are already included. Follow the [Tableau progress notes](tableau_progress.md) for the remaining interaction and package reopen checks. The [live January workbook on Tableau Public](https://public.tableau.com/app/profile/nihira.sharma/viz/AirlineOperationsJanuary2025/01OperationsOverview) is also linked in the README and case study. Its public page shows only the three dashboard tabs; the analytics verifier does not test the live site's interactions.
