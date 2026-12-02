@@ -1,0 +1,156 @@
+{
+  "reviewed_on": "2026-10-23",
+  "status": "verified_with_presentation_notes",
+  "method": "Separate headless Chrome session using visible filter controls and dashboard tabs; visual comparison of captured values with read-only DuckDB SQL. Default captures are native Tableau PNG exports.",
+  "workbooks": {
+    "annual": "https://public.tableau.com/app/profile/nihira.sharma/viz/AirlineOperations2025/01OperationsOverview",
+    "january": "https://public.tableau.com/app/profile/nihira.sharma/viz/AirlineOperationsJanuary2025/01OperationsOverview"
+  },
+  "default_checkpoint_status": "Both periods rendered, six captures saved; displayed annual KPI, category, severity, origin/route ranking and heatmap extrema agree with accepted SQL analysis.",
+  "filtered_checks": [
+    {
+      "filters": {
+        "reporting_airline": "AA"
+      },
+      "observed": {
+        "scheduled_flights": 973653,
+        "arrival_on_time_percent": 74.29,
+        "cancellation_percent": 1.82,
+        "diversion_percent": 0.32,
+        "median_minutes": 46,
+        "p90_minutes": 167
+      },
+      "result": "matched SQL; filter persisted from overview to diagnostics"
+    },
+    {
+      "filters": {
+        "origin_airport": "JFK"
+      },
+      "observed": {
+        "scheduled_flights": 104760,
+        "arrival_on_time_percent": 75.14,
+        "cancellation_percent": 2.02,
+        "diversion_percent": 0.26
+      },
+      "result": "matched SQL"
+    },
+    {
+      "filters": {
+        "origin_airport": "JFK",
+        "destination_airport": "LAX"
+      },
+      "observed": {
+        "scheduled_flights": 10268,
+        "arrival_on_time_percent": 79.45,
+        "cancellation_percent": 0.91,
+        "diversion_percent": 0.18
+      },
+      "result": "matched SQL"
+    },
+    {
+      "filters": {
+        "reporting_airline": "AA",
+        "origin_airport": "JFK",
+        "destination_airport": "LAX"
+      },
+      "observed": {
+        "scheduled_flights": 3251,
+        "eligible_arrivals": 3222,
+        "delayed_arrivals": 590,
+        "arrival_on_time_percent": 81.69,
+        "cancellation_percent": 0.77,
+        "diversion_percent": 0.12,
+        "median_minutes": 47,
+        "p90_minutes": 216.1
+      },
+      "result": "matched SQL across overview, hotspots and diagnostics; heatmap correctly blank because largest weekday/hour group has 62 eligible arrivals, below 100"
+    },
+    {
+      "filters": {
+        "reporting_airline": "HA"
+      },
+      "observed": {
+        "late_aircraft_minutes": 242879,
+        "air_carrier_minutes": 448352
+      },
+      "result": "minute values matched SQL; category order remained manual rather than descending"
+    },
+    {
+      "filters": {
+        "flight_date_start": "2025-01-01",
+        "flight_date_end": "2025-01-31"
+      },
+      "observed": {
+        "scheduled_flights": 539747,
+        "arrival_on_time_percent": 81.21,
+        "cancellation_percent": 3.02,
+        "diversion_percent": 0.22,
+        "median_minutes": 40,
+        "p90_minutes": 145
+      },
+      "result": "January within annual workbook matched original January SQL and pilot; values captured after range-filter response and mark animation completed"
+    }
+  ],
+  "presentation_notes": [
+    "Daily cancellation axis fixed at 20% clips filtered maxima (AA 28.2041% on 2025-01-09).",
+    "Reported Delay Causes uses a manual category order; it does not dynamically rerank with filters.",
+    "Annual daily-chart ticks/grids are dense. Median title is truncated in native PNG export; P90 label can wrap when quantiles have decimals. Diagnostics contains aarivals/cuase typos."
+  ],
+  "boundaries": [
+    "No Tableau Desktop native package reopen was performed.",
+    "No authoring changes were applied or republished during this review.",
+    "Only the recorded filter states were numerically reviewed, not every possible combination."
+  ],
+  "evidence_files": [
+    {
+      "path": "reports/2025/qa/01-aa-overview.png",
+      "sha256": "552f6b91d86cbef84cbbfdbfbff1aa782e015723f8f812b5e5d3db70370ba352",
+      "bytes": 272208
+    },
+    {
+      "path": "reports/2025/qa/02-aa-diagnostics.png",
+      "sha256": "9536429c514eef0f0a62753fabbcbfd47eb2a0844af494bb9385cd68aedfeba8",
+      "bytes": 288000
+    },
+    {
+      "path": "reports/2025/qa/03-jfk-overview.png",
+      "sha256": "d3b22d139aea8e31f985433f94a8ec7ab26103fd0665e56786b97ff8302ff696",
+      "bytes": 281143
+    },
+    {
+      "path": "reports/2025/qa/04-jfk-lax-overview.png",
+      "sha256": "46a7a695a21d34f51fb7aacead91b40d873aa74bff49829c42502ae7c8363e8e",
+      "bytes": 275189
+    },
+    {
+      "path": "reports/2025/qa/05-aa-jfk-lax-overview.png",
+      "sha256": "341f47e24d7a57fffbb64797d5bdcd6704a275d3e12ea511915fe9be7dedf528",
+      "bytes": 269800
+    },
+    {
+      "path": "reports/2025/qa/06-aa-jfk-lax-hotspots.png",
+      "sha256": "19ab13d10118b4ce88d0684b67457584fc1ab6bc770da524aa1711b64bd3c31f",
+      "bytes": 239771
+    },
+    {
+      "path": "reports/2025/qa/07-aa-jfk-lax-diagnostics.png",
+      "sha256": "805a137b1753cf236eb3b66c324f2508918866891dbd03e16e1e5cdbfdbb4e68",
+      "bytes": 286023
+    },
+    {
+      "path": "reports/2025/qa/08-ha-diagnostics.png",
+      "sha256": "5cd3c4ac73fd028272ab35f384636691f8d9ec56d9c1d344ec1f31b4b31fed34",
+      "bytes": 286198
+    },
+    {
+      "path": "reports/2025/qa/09-january-in-annual-overview.png",
+      "sha256": "c22dd63975ce97baa1806e7c025d813a9fe215fd2b38df9b036fd3dca6be91aa",
+      "bytes": 281494
+    },
+    {
+      "path": "reports/2025/qa/10-january-in-annual-diagnostics.png",
+      "sha256": "b28fcde933e4fed736d5d69ecfd20333f84217026ceeb080059b52c7666c7f55",
+      "bytes": 287804
+    }
+  ]
+}

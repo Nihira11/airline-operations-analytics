@@ -129,6 +129,18 @@ def validate_staging(connection, types):
                 f"CAST({identifier(name)} AS VARCHAR) FROM staging.source_flights "
                 f"WHERE {identifier(name)} < 0", [name],
             )
+    connection.execute("""
+        INSERT INTO staging.source_quality_issues
+        SELECT source_record_number, 'CRSElapsedTime',
+            'missing_scheduled_elapsed_on_cancelled_flight', NULL
+        FROM staging.source_flights WHERE Cancelled AND CRSElapsedTime IS NULL
+    """)
+    connection.execute("""
+        INSERT INTO staging.source_quality_issues
+        SELECT source_record_number, 'ArrDelay',
+            'missing_arrival_delay_on_completed_flight', NULL
+        FROM staging.source_flights WHERE NOT Cancelled AND NOT Diverted AND ArrDelay IS NULL
+    """)
     return range_checks
 
 
@@ -258,7 +270,9 @@ def build(year, month):
             """).fetchone()
             report = {
                 "period": period,
-                "status": "passed_with_warnings" if any(range_checks.values()) else "passed",
+                "status": "passed_with_warnings" if connection.execute(
+                    "SELECT count(*) FROM staging.source_quality_issues"
+                ).fetchone()[0] else "passed",
                 "duckdb_version": duckdb.__version__,
                 "source_manifest": str(manifest_path.relative_to(ROOT)),
                 "source_csv_sha256": source["sha256"],
@@ -283,7 +297,7 @@ def build(year, month):
                 },
                 "exports": exports,
                 "limitations": [
-                    "January 2025 only; candidate flight key uniqueness is checked per input month.",
+                    f"{period} only; candidate flight key uniqueness is checked per input month.",
                     "Local clock times cannot establish UTC timestamps or cross-airport elapsed durations.",
                     "Statistical outliers are retained; no unsupported upper-bound clipping is applied.",
                     "Cancellation/diversion rows have NULL prediction labels, not negative labels.",

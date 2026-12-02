@@ -1,0 +1,66 @@
+{
+  "performed_on": "2026-10-23",
+  "removed_duplicates_and_caches": [
+    "tableau/assets/lilac/kpi-symbols/source/route.svg",
+    "tableau/assets/lilac/kpi-symbols/source/provenance.json",
+    "tableau/assets/lilac/kpi-symbols/source/plane.svg",
+    "tableau/assets/lilac/kpi-symbols/source/clock.svg",
+    "tableau/assets/lilac/kpi-symbols/source/circle-x.svg",
+    "tableau/assets/lilac/kpi-symbols/scheduled-flights.svg",
+    "tableau/assets/lilac/kpi-symbols/on-time-arrivals.svg",
+    "tableau/assets/lilac/kpi-symbols/diversions.svg",
+    "tableau/assets/lilac/kpi-symbols/cancellations.svg",
+    "tableau/assets/lilac/kpi-symbols/LUCIDE-LICENSE.txt",
+    "tableau/assets/lilac/kpi-symbols/.DS_Store",
+    "src/__pycache__",
+    "tests/__pycache__",
+    "tableau/.DS_Store",
+    "tableau/assets/.DS_Store",
+    "tableau/design/mockups/.DS_Store",
+    "tableau/assets/lilac/.DS_Store",
+    "reports/.DS_Store",
+    "reports/2025-01/.DS_Store",
+    "data/processed/2025/analysis (temporary annual analysis copy superseded by reports/2025/tables)"
+  ],
+  "preserved_design_files_moved": [
+    [
+      "tableau/mockups",
+      "tableau/design/mockups"
+    ],
+    [
+      "tableau/assets/lilac/aviation-header.png",
+      "tableau/design/header-development/aviation-header.png"
+    ],
+    [
+      "tableau/assets/lilac/aviation-header-generation.json",
+      "tableau/design/header-development/aviation-header-generation.json"
+    ],
+    [
+      "tableau/assets/lilac/aviation-header-banner-1200x116.png",
+      "tableau/design/header-development/aviation-header-banner-1200x116.png"
+    ],
+    [
+      "tableau/assets/lilac/aviation-header-banner-generation.json",
+      "tableau/design/header-development/aviation-header-banner-generation.json"
+    ]
+  ],
+  "retained": "All raw/prepared data, source workbooks, packaged workbooks, authoring support folders, source artwork and licences",
+  "follow_up_cleanup": {
+    "performed_on": "2026-12-02",
+    "removed": [
+      ".DS_Store",
+      "tableau/.DS_Store",
+      "data/.DS_Store",
+      "sql/.DS_Store",
+      "tableau/Airline Operations 2025.twb Files/.DS_Store",
+      "data/processed/.DS_Store",
+      "data/raw/.DS_Store"
+    ],
+    "ignored_additionally": [
+      "*.icloud"
+    ],
+    "preserved_cloud_files": "All iCloud placeholder records, raw/prepared data, the annual Tableau package and authoring support files are retained; no cloud-backed data was deleted.",
+    "january_package": "Restored the tracked 30,125,540-byte January .twbx from HEAD after iCloud offloaded it.",
+    "validation": "30 tests passed using the pinned DuckDB 1.5.6 in a temporary runtime outside iCloud; existing SQL-table, screenshot and historical release artifact hashes match. Full data-build verification was not rerun against offloaded data."
+  }
+}

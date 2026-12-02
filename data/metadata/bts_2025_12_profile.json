@@ -1,0 +1,1320 @@
+{
+  "csv_path": "data/raw/2025-12/On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2025_12.csv",
+  "row_count": 582304,
+  "physical_column_count": 110,
+  "named_column_count": 109,
+  "columns": [
+    {
+      "position": 1,
+      "name": "Year",
+      "blank_count": 0,
+      "blank_percent": 0.0,
+      "example_nonblank_values": [
+        "2025"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 2,
+      "name": "Quarter",
+      "blank_count": 0,
+      "blank_percent": 0.0,
+      "example_nonblank_values": [
+        "4"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 3,
+      "name": "Month",
+      "blank_count": 0,
+      "blank_percent": 0.0,
+      "example_nonblank_values": [
+        "12"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 4,
+      "name": "DayofMonth",
+      "blank_count": 0,
+      "blank_percent": 0.0,
+      "example_nonblank_values": [
+        "19",
+        "20",
+        "21"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 5,
+      "name": "DayOfWeek",
+      "blank_count": 0,
+      "blank_percent": 0.0,
+      "example_nonblank_values": [
+        "5",
+        "6",
+        "7"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 6,
+      "name": "FlightDate",
+      "blank_count": 0,
+      "blank_percent": 0.0,
+      "example_nonblank_values": [
+        "2025-12-19",
+        "2025-12-20",
+        "2025-12-21"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 7,
+      "name": "Reporting_Airline",
+      "blank_count": 0,
+      "blank_percent": 0.0,
+      "example_nonblank_values": [
+        "B6",
+        "DL",
+        "YX"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 8,
+      "name": "DOT_ID_Reporting_Airline",
+      "blank_count": 0,
+      "blank_percent": 0.0,
+      "example_nonblank_values": [
+        "20409",
+        "19790",
+        "20452"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 9,
+      "name": "IATA_CODE_Reporting_Airline",
+      "blank_count": 0,
+      "blank_percent": 0.0,
+      "example_nonblank_values": [
+        "B6",
+        "DL",
+        "YX"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 10,
+      "name": "Tail_Number",
+      "blank_count": 853,
+      "blank_percent": 0.1465,
+      "example_nonblank_values": [
+        "N535JB",
+        "N638JB",
+        "N665JB"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 11,
+      "name": "Flight_Number_Reporting_Airline",
+      "blank_count": 0,
+      "blank_percent": 0.0,
+      "example_nonblank_values": [
+        "1067",
+        "1068",
+        "1069"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 12,
+      "name": "OriginAirportID",
+      "blank_count": 0,
+      "blank_percent": 0.0,
+      "example_nonblank_values": [
+        "12197",
+        "14027",
+        "10721"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 13,
+      "name": "OriginAirportSeqID",
+      "blank_count": 0,
+      "blank_percent": 0.0,
+      "example_nonblank_values": [
+        "1219702",
+        "1402702",
+        "1072103"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 14,
+      "name": "OriginCityMarketID",
+      "blank_count": 0,
+      "blank_percent": 0.0,
+      "example_nonblank_values": [
+        "31703",
+        "34027",
+        "30721"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 15,
+      "name": "Origin",
+      "blank_count": 0,
+      "blank_percent": 0.0,
+      "example_nonblank_values": [
+        "HPN",
+        "PBI",
+        "BOS"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 16,
+      "name": "OriginCityName",
+      "blank_count": 0,
+      "blank_percent": 0.0,
+      "example_nonblank_values": [
+        "White Plains, NY",
+        "West Palm Beach/Palm Beach, FL",
+        "Boston, MA"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 17,
+      "name": "OriginState",
+      "blank_count": 0,
+      "blank_percent": 0.0,
+      "example_nonblank_values": [
+        "NY",
+        "FL",
+        "MA"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 18,
+      "name": "OriginStateFips",
+      "blank_count": 0,
+      "blank_percent": 0.0,
+      "example_nonblank_values": [
+        "36",
+        "12",
+        "25"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 19,
+      "name": "OriginStateName",
+      "blank_count": 0,
+      "blank_percent": 0.0,
+      "example_nonblank_values": [
+        "New York",
+        "Florida",
+        "Massachusetts"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 20,
+      "name": "OriginWac",
+      "blank_count": 0,
+      "blank_percent": 0.0,
+      "example_nonblank_values": [
+        "22",
+        "33",
+        "13"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 21,
+      "name": "DestAirportID",
+      "blank_count": 0,
+      "blank_percent": 0.0,
+      "example_nonblank_values": [
+        "14027",
+        "12197",
+        "11697"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 22,
+      "name": "DestAirportSeqID",
+      "blank_count": 0,
+      "blank_percent": 0.0,
+      "example_nonblank_values": [
+        "1402702",
+        "1219702",
+        "1169707"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 23,
+      "name": "DestCityMarketID",
+      "blank_count": 0,
+      "blank_percent": 0.0,
+      "example_nonblank_values": [
+        "34027",
+        "31703",
+        "32467"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 24,
+      "name": "Dest",
+      "blank_count": 0,
+      "blank_percent": 0.0,
+      "example_nonblank_values": [
+        "PBI",
+        "HPN",
+        "FLL"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 25,
+      "name": "DestCityName",
+      "blank_count": 0,
+      "blank_percent": 0.0,
+      "example_nonblank_values": [
+        "West Palm Beach/Palm Beach, FL",
+        "White Plains, NY",
+        "Fort Lauderdale, FL"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 26,
+      "name": "DestState",
+      "blank_count": 0,
+      "blank_percent": 0.0,
+      "example_nonblank_values": [
+        "FL",
+        "NY",
+        "MA"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 27,
+      "name": "DestStateFips",
+      "blank_count": 0,
+      "blank_percent": 0.0,
+      "example_nonblank_values": [
+        "12",
+        "36",
+        "25"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 28,
+      "name": "DestStateName",
+      "blank_count": 0,
+      "blank_percent": 0.0,
+      "example_nonblank_values": [
+        "Florida",
+        "New York",
+        "Massachusetts"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 29,
+      "name": "DestWac",
+      "blank_count": 0,
+      "blank_percent": 0.0,
+      "example_nonblank_values": [
+        "33",
+        "22",
+        "13"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 30,
+      "name": "CRSDepTime",
+      "blank_count": 0,
+      "blank_percent": 0.0,
+      "example_nonblank_values": [
+        "1559",
+        "1240",
+        "1210"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 31,
+      "name": "DepTime",
+      "blank_count": 8591,
+      "blank_percent": 1.4753,
+      "example_nonblank_values": [
+        "1645",
+        "1716",
+        "1710"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 32,
+      "name": "DepDelay",
+      "blank_count": 8646,
+      "blank_percent": 1.4848,
+      "example_nonblank_values": [
+        "46.00",
+        "77.00",
+        "71.00"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 33,
+      "name": "DepDelayMinutes",
+      "blank_count": 8646,
+      "blank_percent": 1.4848,
+      "example_nonblank_values": [
+        "46.00",
+        "77.00",
+        "71.00"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 34,
+      "name": "DepDel15",
+      "blank_count": 8646,
+      "blank_percent": 1.4848,
+      "example_nonblank_values": [
+        "1.00",
+        "0.00"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 35,
+      "name": "DepartureDelayGroups",
+      "blank_count": 8646,
+      "blank_percent": 1.4848,
+      "example_nonblank_values": [
+        "3",
+        "5",
+        "4"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 36,
+      "name": "DepTimeBlk",
+      "blank_count": 0,
+      "blank_percent": 0.0,
+      "example_nonblank_values": [
+        "1500-1559",
+        "1200-1259",
+        "1400-1459"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 37,
+      "name": "TaxiOut",
+      "blank_count": 8888,
+      "blank_percent": 1.5264,
+      "example_nonblank_values": [
+        "14.00",
+        "10.00",
+        "11.00"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 38,
+      "name": "WheelsOff",
+      "blank_count": 8888,
+      "blank_percent": 1.5264,
+      "example_nonblank_values": [
+        "1659",
+        "1726",
+        "1721"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 39,
+      "name": "WheelsOn",
+      "blank_count": 9189,
+      "blank_percent": 1.578,
+      "example_nonblank_values": [
+        "1936",
+        "1952",
+        "1958"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 40,
+      "name": "TaxiIn",
+      "blank_count": 9189,
+      "blank_percent": 1.578,
+      "example_nonblank_values": [
+        "4.00",
+        "3.00",
+        "12.00"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 41,
+      "name": "CRSArrTime",
+      "blank_count": 0,
+      "blank_percent": 0.0,
+      "example_nonblank_values": [
+        "1859",
+        "1534",
+        "1458"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 42,
+      "name": "ArrTime",
+      "blank_count": 9189,
+      "blank_percent": 1.578,
+      "example_nonblank_values": [
+        "1940",
+        "1955",
+        "2001"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 43,
+      "name": "ArrDelay",
+      "blank_count": 10380,
+      "blank_percent": 1.7826,
+      "example_nonblank_values": [
+        "41.00",
+        "56.00",
+        "62.00"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 44,
+      "name": "ArrDelayMinutes",
+      "blank_count": 10380,
+      "blank_percent": 1.7826,
+      "example_nonblank_values": [
+        "41.00",
+        "56.00",
+        "62.00"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 45,
+      "name": "ArrDel15",
+      "blank_count": 10380,
+      "blank_percent": 1.7826,
+      "example_nonblank_values": [
+        "1.00",
+        "0.00"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 46,
+      "name": "ArrivalDelayGroups",
+      "blank_count": 10380,
+      "blank_percent": 1.7826,
+      "example_nonblank_values": [
+        "2",
+        "3",
+        "4"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 47,
+      "name": "ArrTimeBlk",
+      "blank_count": 0,
+      "blank_percent": 0.0,
+      "example_nonblank_values": [
+        "1800-1859",
+        "1500-1559",
+        "1400-1459"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 48,
+      "name": "Cancelled",
+      "blank_count": 0,
+      "blank_percent": 0.0,
+      "example_nonblank_values": [
+        "0.00",
+        "1.00"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 49,
+      "name": "CancellationCode",
+      "blank_count": 573303,
+      "blank_percent": 98.4542,
+      "example_nonblank_values": [
+        "A",
+        "B",
+        "C"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 50,
+      "name": "Diverted",
+      "blank_count": 0,
+      "blank_percent": 0.0,
+      "example_nonblank_values": [
+        "0.00",
+        "1.00"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 51,
+      "name": "CRSElapsedTime",
+      "blank_count": 0,
+      "blank_percent": 0.0,
+      "example_nonblank_values": [
+        "180.00",
+        "174.00",
+        "168.00"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 52,
+      "name": "ActualElapsedTime",
+      "blank_count": 10380,
+      "blank_percent": 1.7826,
+      "example_nonblank_values": [
+        "175.00",
+        "159.00",
+        "171.00"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 53,
+      "name": "AirTime",
+      "blank_count": 10380,
+      "blank_percent": 1.7826,
+      "example_nonblank_values": [
+        "157.00",
+        "146.00",
+        "156.00"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 54,
+      "name": "Flights",
+      "blank_count": 0,
+      "blank_percent": 0.0,
+      "example_nonblank_values": [
+        "1.00"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 55,
+      "name": "Distance",
+      "blank_count": 0,
+      "blank_percent": 0.0,
+      "example_nonblank_values": [
+        "1056.00",
+        "1237.00",
+        "982.00"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 56,
+      "name": "DistanceGroup",
+      "blank_count": 0,
+      "blank_percent": 0.0,
+      "example_nonblank_values": [
+        "5",
+        "4",
+        "2"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 57,
+      "name": "CarrierDelay",
+      "blank_count": 429191,
+      "blank_percent": 73.7057,
+      "example_nonblank_values": [
+        "0.00",
+        "8.00",
+        "9.00"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 58,
+      "name": "WeatherDelay",
+      "blank_count": 429191,
+      "blank_percent": 73.7057,
+      "example_nonblank_values": [
+        "41.00",
+        "0.00",
+        "188.00"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 59,
+      "name": "NASDelay",
+      "blank_count": 429191,
+      "blank_percent": 73.7057,
+      "example_nonblank_values": [
+        "0.00",
+        "42.00",
+        "49.00"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 60,
+      "name": "SecurityDelay",
+      "blank_count": 429191,
+      "blank_percent": 73.7057,
+      "example_nonblank_values": [
+        "0.00",
+        "9.00",
+        "12.00"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 61,
+      "name": "LateAircraftDelay",
+      "blank_count": 429191,
+      "blank_percent": 73.7057,
+      "example_nonblank_values": [
+        "0.00",
+        "56.00",
+        "54.00"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 62,
+      "name": "FirstDepTime",
+      "blank_count": 577738,
+      "blank_percent": 99.2159,
+      "example_nonblank_values": [
+        "1921",
+        "1039",
+        "0745"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 63,
+      "name": "TotalAddGTime",
+      "blank_count": 577740,
+      "blank_percent": 99.2162,
+      "example_nonblank_values": [
+        "40.00",
+        "39.00",
+        "12.00"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 64,
+      "name": "LongestAddGTime",
+      "blank_count": 577740,
+      "blank_percent": 99.2162,
+      "example_nonblank_values": [
+        "40.00",
+        "39.00",
+        "12.00"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 65,
+      "name": "DivAirportLandings",
+      "blank_count": 0,
+      "blank_percent": 0.0,
+      "example_nonblank_values": [
+        "0",
+        "2",
+        "1"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 66,
+      "name": "DivReachedDest",
+      "blank_count": 580925,
+      "blank_percent": 99.7632,
+      "example_nonblank_values": [
+        "0.00",
+        "1.00"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 67,
+      "name": "DivActualElapsedTime",
+      "blank_count": 581113,
+      "blank_percent": 99.7955,
+      "example_nonblank_values": [
+        "938.00",
+        "437.00",
+        "352.00"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 68,
+      "name": "DivArrDelay",
+      "blank_count": 581113,
+      "blank_percent": 99.7955,
+      "example_nonblank_values": [
+        "675.00",
+        "466.00",
+        "173.00"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 69,
+      "name": "DivDistance",
+      "blank_count": 580925,
+      "blank_percent": 99.7632,
+      "example_nonblank_values": [
+        "30.00",
+        "0.00",
+        "632.00"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 70,
+      "name": "Div1Airport",
+      "blank_count": 580812,
+      "blank_percent": 99.7438,
+      "example_nonblank_values": [
+        "JFK",
+        "OAK",
+        "FLL"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 71,
+      "name": "Div1AirportID",
+      "blank_count": 580812,
+      "blank_percent": 99.7438,
+      "example_nonblank_values": [
+        "12478",
+        "13796",
+        "11697"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 72,
+      "name": "Div1AirportSeqID",
+      "blank_count": 580812,
+      "blank_percent": 99.7438,
+      "example_nonblank_values": [
+        "1247805",
+        "1379611",
+        "1169707"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 73,
+      "name": "Div1WheelsOn",
+      "blank_count": 580812,
+      "blank_percent": 99.7438,
+      "example_nonblank_values": [
+        "2133",
+        "0200",
+        "1908"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 74,
+      "name": "Div1TotalGTime",
+      "blank_count": 580812,
+      "blank_percent": 99.7438,
+      "example_nonblank_values": [
+        "47.00",
+        "248.00",
+        "32.00"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 75,
+      "name": "Div1LongestGTime",
+      "blank_count": 580812,
+      "blank_percent": 99.7438,
+      "example_nonblank_values": [
+        "30.00",
+        "191.00",
+        "24.00"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 76,
+      "name": "Div1WheelsOff",
+      "blank_count": 581099,
+      "blank_percent": 99.7931,
+      "example_nonblank_values": [
+        "2037",
+        "0938",
+        "2051"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 77,
+      "name": "Div1TailNum",
+      "blank_count": 581099,
+      "blank_percent": 99.7931,
+      "example_nonblank_values": [
+        "N636JB",
+        "N962JT",
+        "N3065J"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 78,
+      "name": "Div2Airport",
+      "blank_count": 582278,
+      "blank_percent": 99.9955,
+      "example_nonblank_values": [
+        "JFK",
+        "LAS",
+        "MYR"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 79,
+      "name": "Div2AirportID",
+      "blank_count": 582278,
+      "blank_percent": 99.9955,
+      "example_nonblank_values": [
+        "12478",
+        "12889",
+        "13577"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 80,
+      "name": "Div2AirportSeqID",
+      "blank_count": 582278,
+      "blank_percent": 99.9955,
+      "example_nonblank_values": [
+        "1247805",
+        "1288904",
+        "1357702"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 81,
+      "name": "Div2WheelsOn",
+      "blank_count": 582278,
+      "blank_percent": 99.9955,
+      "example_nonblank_values": [
+        "2133",
+        "1641",
+        "2300"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 82,
+      "name": "Div2TotalGTime",
+      "blank_count": 582278,
+      "blank_percent": 99.9955,
+      "example_nonblank_values": [
+        "17.00",
+        "7.00",
+        "41.00"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 83,
+      "name": "Div2LongestGTime",
+      "blank_count": 582278,
+      "blank_percent": 99.9955,
+      "example_nonblank_values": [
+        "17.00",
+        "7.00",
+        "28.00"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 84,
+      "name": "Div2WheelsOff",
+      "blank_count": 582291,
+      "blank_percent": 99.9978,
+      "example_nonblank_values": [
+        "1027",
+        "1155",
+        "0719"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 85,
+      "name": "Div2TailNum",
+      "blank_count": 582291,
+      "blank_percent": 99.9978,
+      "example_nonblank_values": [
+        "220NV",
+        "254NV",
+        "212NV"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 86,
+      "name": "Div3Airport",
+      "blank_count": 582301,
+      "blank_percent": 99.9995,
+      "example_nonblank_values": [
+        "JAX",
+        "BHM",
+        "DFW"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 87,
+      "name": "Div3AirportID",
+      "blank_count": 582301,
+      "blank_percent": 99.9995,
+      "example_nonblank_values": [
+        "12451",
+        "10599",
+        "11298"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 88,
+      "name": "Div3AirportSeqID",
+      "blank_count": 582301,
+      "blank_percent": 99.9995,
+      "example_nonblank_values": [
+        "1245103",
+        "1059904",
+        "1129806"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 89,
+      "name": "Div3WheelsOn",
+      "blank_count": 582301,
+      "blank_percent": 99.9995,
+      "example_nonblank_values": [
+        "1035",
+        "1054",
+        "2147"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 90,
+      "name": "Div3TotalGTime",
+      "blank_count": 582301,
+      "blank_percent": 99.9995,
+      "example_nonblank_values": [
+        "84.00",
+        "44.00",
+        "14.00"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 91,
+      "name": "Div3LongestGTime",
+      "blank_count": 582301,
+      "blank_percent": 99.9995,
+      "example_nonblank_values": [
+        "84.00",
+        "31.00",
+        "14.00"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 92,
+      "name": "Div3WheelsOff",
+      "blank_count": 582302,
+      "blank_percent": 99.9997,
+      "example_nonblank_values": [
+        "1159",
+        "1309"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 93,
+      "name": "Div3TailNum",
+      "blank_count": 582302,
+      "blank_percent": 99.9997,
+      "example_nonblank_values": [
+        "N337MR",
+        "N309JR"
+      ],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 94,
+      "name": "Div4Airport",
+      "blank_count": 582304,
+      "blank_percent": 100.0,
+      "example_nonblank_values": [],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 95,
+      "name": "Div4AirportID",
+      "blank_count": 582304,
+      "blank_percent": 100.0,
+      "example_nonblank_values": [],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 96,
+      "name": "Div4AirportSeqID",
+      "blank_count": 582304,
+      "blank_percent": 100.0,
+      "example_nonblank_values": [],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 97,
+      "name": "Div4WheelsOn",
+      "blank_count": 582304,
+      "blank_percent": 100.0,
+      "example_nonblank_values": [],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 98,
+      "name": "Div4TotalGTime",
+      "blank_count": 582304,
+      "blank_percent": 100.0,
+      "example_nonblank_values": [],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 99,
+      "name": "Div4LongestGTime",
+      "blank_count": 582304,
+      "blank_percent": 100.0,
+      "example_nonblank_values": [],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 100,
+      "name": "Div4WheelsOff",
+      "blank_count": 582304,
+      "blank_percent": 100.0,
+      "example_nonblank_values": [],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 101,
+      "name": "Div4TailNum",
+      "blank_count": 582304,
+      "blank_percent": 100.0,
+      "example_nonblank_values": [],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 102,
+      "name": "Div5Airport",
+      "blank_count": 582304,
+      "blank_percent": 100.0,
+      "example_nonblank_values": [],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 103,
+      "name": "Div5AirportID",
+      "blank_count": 582304,
+      "blank_percent": 100.0,
+      "example_nonblank_values": [],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 104,
+      "name": "Div5AirportSeqID",
+      "blank_count": 582304,
+      "blank_percent": 100.0,
+      "example_nonblank_values": [],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 105,
+      "name": "Div5WheelsOn",
+      "blank_count": 582304,
+      "blank_percent": 100.0,
+      "example_nonblank_values": [],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 106,
+      "name": "Div5TotalGTime",
+      "blank_count": 582304,
+      "blank_percent": 100.0,
+      "example_nonblank_values": [],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 107,
+      "name": "Div5LongestGTime",
+      "blank_count": 582304,
+      "blank_percent": 100.0,
+      "example_nonblank_values": [],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 108,
+      "name": "Div5WheelsOff",
+      "blank_count": 582304,
+      "blank_percent": 100.0,
+      "example_nonblank_values": [],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 109,
+      "name": "Div5TailNum",
+      "blank_count": 582304,
+      "blank_percent": 100.0,
+      "example_nonblank_values": [],
+      "read_type": "text; curated type to be defined during preparation"
+    },
+    {
+      "position": 110,
+      "name": null,
+      "blank_count": 582304,
+      "blank_percent": 100.0,
+      "example_nonblank_values": [],
+      "read_type": "text; curated type to be defined during preparation"
+    }
+  ],
+  "date_min": "2025-12-01",
+  "date_max": "2025-12-31",
+  "date_count": 31,
+  "daily_row_counts": {
+    "2025-12-01": 21089,
+    "2025-12-02": 17989,
+    "2025-12-03": 17751,
+    "2025-12-04": 19442,
+    "2025-12-05": 19238,
+    "2025-12-06": 16339,
+    "2025-12-07": 19972,
+    "2025-12-08": 19236,
+    "2025-12-09": 17408,
+    "2025-12-10": 17607,
+    "2025-12-11": 19478,
+    "2025-12-12": 19786,
+    "2025-12-13": 16374,
+    "2025-12-14": 19989,
+    "2025-12-15": 19236,
+    "2025-12-16": 17424,
+    "2025-12-17": 17676,
+    "2025-12-18": 19930,
+    "2025-12-19": 20391,
+    "2025-12-20": 19169,
+    "2025-12-21": 20046,
+    "2025-12-22": 20087,
+    "2025-12-23": 19860,
+    "2025-12-24": 15596,
+    "2025-12-25": 15437,
+    "2025-12-26": 20028,
+    "2025-12-27": 19153,
+    "2025-12-28": 19999,
+    "2025-12-29": 20079,
+    "2025-12-30": 19961,
+    "2025-12-31": 16534
+  },
+  "reporting_airline_counts": {
+    "AA": 79859,
+    "AS": 21102,
+    "B6": 20560,
+    "DL": 85139,
+    "F9": 16724,
+    "G4": 11516,
+    "HA": 6705,
+    "MQ": 25437,
+    "NK": 11800,
+    "OH": 20505,
+    "OO": 68814,
+    "UA": 65865,
+    "WN": 118075,
+    "YX": 30203
+  },
+  "distinct_airports_origin_or_destination": 343,
+  "distinct_directional_routes": 5828,
+  "status_flag_counts": {
+    "Cancelled": {
+      "0.00": 573303,
+      "1.00": 9001
+    },
+    "Diverted": {
+      "0.00": 580925,
+      "1.00": 1379
+    }
+  },
+  "checks": {
+    "dates_outside_requested_month": 0,
+    "year_month_field_mismatches": 0,
+    "invalid_status_flags": 0,
+    "cancelled_and_diverted": 0,
+    "missing_arrival_delay": 10380,
+    "completed_nondiverted_missing_arrival_delay": 0,
+    "eligible_arrivals": 571924,
+    "arrival_delay_indicator_mismatches": 0
+  },
+  "inspection_scope": "Full-file structure, blank counts, calendar coverage and status/target checks. Duplicate keys, complete type/range validation and lookup joins remain pending."
+}

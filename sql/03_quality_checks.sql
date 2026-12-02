@@ -4,7 +4,9 @@ FROM analytics.flights WHERE flight_date IS NULL OR reporting_airline IS NULL
     OR airline_id IS NULL OR flight_number IS NULL OR origin_airport_id IS NULL
     OR destination_airport_id IS NULL OR origin_airport IS NULL OR destination_airport IS NULL
     OR scheduled_departure_hhmm IS NULL OR scheduled_arrival_hhmm IS NULL
-    OR scheduled_elapsed_minutes IS NULL OR distance_miles IS NULL
+    -- Two observed June 2025 cancellations have no scheduled elapsed minutes.
+    -- Keep those source NULLs and flag them; their flight/cancellation counts remain valid.
+    OR (scheduled_elapsed_minutes IS NULL AND NOT is_cancelled) OR distance_miles IS NULL
     OR is_cancelled IS NULL OR is_diverted IS NULL
 UNION ALL
 SELECT 'calendar_mismatch', count(*) FROM analytics.flights
@@ -27,8 +29,13 @@ UNION ALL
 SELECT 'overlapping_cancelled_and_diverted', count(*) FROM analytics.flights
 WHERE is_cancelled AND is_diverted
 UNION ALL
-SELECT 'completed_missing_arrival_outcome', count(*) FROM analytics.flights
+SELECT 'unflagged_completed_missing_arrival_outcome', count(*) FROM analytics.flights f
 WHERE NOT is_cancelled AND NOT is_diverted AND arrival_delay_minutes IS NULL
+    AND NOT EXISTS (
+        SELECT 1 FROM staging.source_quality_issues q
+        WHERE q.source_record_number = f.source_record_number AND q.source_field = 'ArrDelay'
+            AND q.issue_code = 'missing_arrival_delay_on_completed_flight'
+    )
 UNION ALL
 SELECT 'ineligible_has_prediction_label', count(*) FROM analytics.flights
 WHERE NOT is_arrival_eligible AND arrival_delayed_15 IS NOT NULL
@@ -70,6 +77,15 @@ SELECT 'invalid_source_flight_count', count(*) FROM staging.source_flights
 WHERE Flights IS DISTINCT FROM 1
 UNION ALL
 SELECT 'negative_core_measure', count(*) FROM analytics.flights
-WHERE scheduled_elapsed_minutes < 0 OR actual_elapsed_minutes < 0 OR air_time_minutes < 0
+WHERE actual_elapsed_minutes < 0 OR air_time_minutes < 0
     OR distance_miles < 0 OR carrier_delay_minutes < 0 OR weather_delay_minutes < 0
-    OR nas_delay_minutes < 0 OR security_delay_minutes < 0 OR late_aircraft_delay_minutes < 0;
+    OR nas_delay_minutes < 0 OR security_delay_minutes < 0 OR late_aircraft_delay_minutes < 0
+UNION ALL
+-- Five observed Nov/Dec 2025 source durations are negative. This unused dashboard
+-- feature is retained for audit with an explicit warning, not repaired or used in rates.
+SELECT 'unflagged_negative_scheduled_duration', count(*) FROM analytics.flights f
+WHERE scheduled_elapsed_minutes < 0 AND NOT EXISTS (
+    SELECT 1 FROM staging.source_quality_issues q
+    WHERE q.source_record_number = f.source_record_number AND q.source_field = 'CRSElapsedTime'
+        AND q.issue_code = 'negative_nonnegative_measure'
+);

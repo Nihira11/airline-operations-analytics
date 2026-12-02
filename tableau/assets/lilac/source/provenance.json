@@ -1,0 +1,28 @@
+{
+  "library": "Lucide",
+  "license": "ISC; clock also derived from Feather under MIT",
+  "source": "https://github.com/lucide-icons/lucide/tree/main/icons",
+  "changes": "Theme colours; 256px PNG export; filled plane and dashed route path.",
+  "icons": [
+    {
+      "name": "scheduled-flights",
+      "color": "#8552B3",
+      "source": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/plane.svg"
+    },
+    {
+      "name": "on-time-arrivals",
+      "color": "#8552B3",
+      "source": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/clock.svg"
+    },
+    {
+      "name": "cancellations",
+      "color": "#C76688",
+      "source": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/circle-x.svg"
+    },
+    {
+      "name": "diversions",
+      "color": "#8552B3",
+      "source": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/route.svg"
+    }
+  ]
+}

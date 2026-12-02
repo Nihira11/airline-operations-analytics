@@ -1,0 +1,2 @@
+date_start,date_end,scheduled_flights,cancelled_flights,diverted_flights,eligible_arrivals,on_time_arrivals,delayed_arrivals,arrival_on_time_rate,cancellation_rate,diversion_rate,average_positive_arrival_delay_minutes,median_delayed_arrival_minutes,p90_delayed_arrival_minutes,reporting_airlines,directional_routes
+2025-01-01,2025-12-31,7001619,102876,19258,6879484,5344846,1534638,0.7769254205693334,0.01469317310753413,0.0027505067042351205,17.2661102198944,43.0,152.0,14,6938

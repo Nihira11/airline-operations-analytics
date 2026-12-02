@@ -1,0 +1,503 @@
+{
+  "period": "2025",
+  "status": "passed_with_warnings",
+  "months": 12,
+  "date_min": "2025-01-01",
+  "date_max": "2025-12-31",
+  "date_count": 365,
+  "source_rows": 7001619,
+  "exported_rows": 7001619,
+  "rows_removed": 0,
+  "tableau_fields": [
+    {
+      "name": "flight_id",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "flight_date",
+      "type": "DATE"
+    },
+    {
+      "name": "reporting_airline",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "flight_number",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "origin_airport",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "destination_airport",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "route",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "scheduled_departure_local",
+      "type": "TIME"
+    },
+    {
+      "name": "scheduled_departure_hour",
+      "type": "INTEGER"
+    },
+    {
+      "name": "scheduled_arrival_local",
+      "type": "TIME"
+    },
+    {
+      "name": "scheduled_departure_is_2400",
+      "type": "BOOLEAN"
+    },
+    {
+      "name": "scheduled_arrival_is_2400",
+      "type": "BOOLEAN"
+    },
+    {
+      "name": "scheduled_elapsed_minutes",
+      "type": "INTEGER"
+    },
+    {
+      "name": "distance_miles",
+      "type": "INTEGER"
+    },
+    {
+      "name": "departure_delay_minutes",
+      "type": "INTEGER"
+    },
+    {
+      "name": "arrival_delay_minutes",
+      "type": "INTEGER"
+    },
+    {
+      "name": "positive_arrival_delay_minutes",
+      "type": "INTEGER"
+    },
+    {
+      "name": "operation_status",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "is_cancelled",
+      "type": "BOOLEAN"
+    },
+    {
+      "name": "is_diverted",
+      "type": "BOOLEAN"
+    },
+    {
+      "name": "is_arrival_eligible",
+      "type": "BOOLEAN"
+    },
+    {
+      "name": "arrival_delayed_15",
+      "type": "BOOLEAN"
+    },
+    {
+      "name": "has_reported_delay_causes",
+      "type": "BOOLEAN"
+    },
+    {
+      "name": "carrier_delay_minutes",
+      "type": "INTEGER"
+    },
+    {
+      "name": "weather_delay_minutes",
+      "type": "INTEGER"
+    },
+    {
+      "name": "nas_delay_minutes",
+      "type": "INTEGER"
+    },
+    {
+      "name": "security_delay_minutes",
+      "type": "INTEGER"
+    },
+    {
+      "name": "late_aircraft_delay_minutes",
+      "type": "INTEGER"
+    },
+    {
+      "name": "has_source_quality_issue",
+      "type": "BOOLEAN"
+    },
+    {
+      "name": "scheduled_flight_count",
+      "type": "INTEGER"
+    },
+    {
+      "name": "cancelled_flight_count",
+      "type": "INTEGER"
+    },
+    {
+      "name": "diverted_flight_count",
+      "type": "INTEGER"
+    },
+    {
+      "name": "eligible_arrival_count",
+      "type": "INTEGER"
+    },
+    {
+      "name": "on_time_arrival_count",
+      "type": "INTEGER"
+    },
+    {
+      "name": "delayed_arrival_count",
+      "type": "INTEGER"
+    },
+    {
+      "name": "origin_city",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "origin_state",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "destination_city",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "destination_state",
+      "type": "VARCHAR"
+    }
+  ],
+  "tableau_schema_matches_january": true,
+  "duplicate_flight_ids": 0,
+  "csv_reconciliation": "Exact typed multiset match in both directions",
+  "summary_counts": {
+    "scheduled_flight_count": 7001619,
+    "cancelled_flight_count": 102876,
+    "diverted_flight_count": 19258,
+    "eligible_arrival_count": 6879484,
+    "on_time_arrival_count": 5344846,
+    "delayed_arrival_count": 1534638
+  },
+  "non_cancelled_non_diverted_missing_arrival_outcomes": 1,
+  "arrival_on_time_rate": 0.7769254205693334,
+  "cancellation_rate": 0.01469317310753413,
+  "diversion_rate": 0.0027505067042351205,
+  "median_delayed_arrival_minutes": 43.0,
+  "p90_delayed_arrival_minutes": 152.0,
+  "inventory": {
+    "reporting_airlines": 14,
+    "directional_routes": 6938,
+    "airports": 352
+  },
+  "highest_daily_cancellation_rate": {
+    "date": "2025-01-10",
+    "rate": 0.15979410283668102
+  },
+  "monthly_counts": [
+    {
+      "month": 1,
+      "scheduled_flights": 539747,
+      "cancellations": 16312,
+      "diversions": 1166,
+      "eligible_arrivals": 522269,
+      "on_time_arrivals": 424139,
+      "delayed_arrivals": 98130
+    },
+    {
+      "month": 2,
+      "scheduled_flights": 504884,
+      "cancellations": 7405,
+      "diversions": 1003,
+      "eligible_arrivals": 496476,
+      "on_time_arrivals": 393374,
+      "delayed_arrivals": 103102
+    },
+    {
+      "month": 3,
+      "scheduled_flights": 600872,
+      "cancellations": 6923,
+      "diversions": 1648,
+      "eligible_arrivals": 592301,
+      "on_time_arrivals": 476267,
+      "delayed_arrivals": 116034
+    },
+    {
+      "month": 4,
+      "scheduled_flights": 583950,
+      "cancellations": 4914,
+      "diversions": 1306,
+      "eligible_arrivals": 577730,
+      "on_time_arrivals": 464126,
+      "delayed_arrivals": 113604
+    },
+    {
+      "month": 5,
+      "scheduled_flights": 605648,
+      "cancellations": 6344,
+      "diversions": 1730,
+      "eligible_arrivals": 597574,
+      "on_time_arrivals": 456536,
+      "delayed_arrivals": 141038
+    },
+    {
+      "month": 6,
+      "scheduled_flights": 611575,
+      "cancellations": 9736,
+      "diversions": 2367,
+      "eligible_arrivals": 599472,
+      "on_time_arrivals": 430067,
+      "delayed_arrivals": 169405
+    },
+    {
+      "month": 7,
+      "scheduled_flights": 631428,
+      "cancellations": 15473,
+      "diversions": 3144,
+      "eligible_arrivals": 612811,
+      "on_time_arrivals": 435799,
+      "delayed_arrivals": 177012
+    },
+    {
+      "month": 8,
+      "scheduled_flights": 602378,
+      "cancellations": 6483,
+      "diversions": 2162,
+      "eligible_arrivals": 593733,
+      "on_time_arrivals": 459813,
+      "delayed_arrivals": 133920
+    },
+    {
+      "month": 9,
+      "scheduled_flights": 562439,
+      "cancellations": 2886,
+      "diversions": 1224,
+      "eligible_arrivals": 558328,
+      "on_time_arrivals": 465469,
+      "delayed_arrivals": 92859
+    },
+    {
+      "month": 10,
+      "scheduled_flights": 605844,
+      "cancellations": 3204,
+      "diversions": 1070,
+      "eligible_arrivals": 601570,
+      "on_time_arrivals": 479319,
+      "delayed_arrivals": 122251
+    },
+    {
+      "month": 11,
+      "scheduled_flights": 570550,
+      "cancellations": 14195,
+      "diversions": 1059,
+      "eligible_arrivals": 555296,
+      "on_time_arrivals": 441126,
+      "delayed_arrivals": 114170
+    },
+    {
+      "month": 12,
+      "scheduled_flights": 582304,
+      "cancellations": 9001,
+      "diversions": 1379,
+      "eligible_arrivals": 571924,
+      "on_time_arrivals": 418811,
+      "delayed_arrivals": 153113
+    }
+  ],
+  "source_quality_issues": {
+    "2025-01": [
+      {
+        "source_record_number": 81598,
+        "source_field": "DivActualElapsedTime",
+        "issue_code": "negative_nonnegative_measure",
+        "observed_value": "-175"
+      }
+    ],
+    "2025-06": [
+      {
+        "source_record_number": 566196,
+        "source_field": "CRSElapsedTime",
+        "issue_code": "missing_scheduled_elapsed_on_cancelled_flight",
+        "observed_value": null
+      },
+      {
+        "source_record_number": 566341,
+        "source_field": "CRSElapsedTime",
+        "issue_code": "missing_scheduled_elapsed_on_cancelled_flight",
+        "observed_value": null
+      }
+    ],
+    "2025-09": [
+      {
+        "source_record_number": 410706,
+        "source_field": "ArrDelay",
+        "issue_code": "missing_arrival_delay_on_completed_flight",
+        "observed_value": null
+      }
+    ],
+    "2025-11": [
+      {
+        "source_record_number": 52880,
+        "source_field": "CRSElapsedTime",
+        "issue_code": "negative_nonnegative_measure",
+        "observed_value": "-60"
+      },
+      {
+        "source_record_number": 491825,
+        "source_field": "CRSElapsedTime",
+        "issue_code": "negative_nonnegative_measure",
+        "observed_value": "-85"
+      },
+      {
+        "source_record_number": 534601,
+        "source_field": "CRSElapsedTime",
+        "issue_code": "negative_nonnegative_measure",
+        "observed_value": "-99"
+      },
+      {
+        "source_record_number": 534605,
+        "source_field": "CRSElapsedTime",
+        "issue_code": "negative_nonnegative_measure",
+        "observed_value": "-67"
+      }
+    ],
+    "2025-12": [
+      {
+        "source_record_number": 173971,
+        "source_field": "CRSElapsedTime",
+        "issue_code": "negative_nonnegative_measure",
+        "observed_value": "-61"
+      }
+    ]
+  },
+  "provenance": [
+    {
+      "period": "2025-01",
+      "manifest": "data/metadata/bts_2025_01_manifest.json",
+      "manifest_sha256": "029bdcd257405fa08109073066e94021e652262d61e39781873a964d8f548397",
+      "quality_report": "data/metadata/bts_2025_01_quality.json",
+      "quality_report_sha256": "d8a9a7f391fd8f553b4646aabce4ade221fb4c70636eabb07a2ce1c5e771102b"
+    },
+    {
+      "period": "2025-02",
+      "manifest": "data/metadata/bts_2025_02_manifest.json",
+      "manifest_sha256": "9d9135680e6095ae40408bc67eac1ef76c50d14e21bef22078da6100a7a4e0e5",
+      "quality_report": "data/metadata/bts_2025_02_quality.json",
+      "quality_report_sha256": "25e37fc26bb14f9fd09e03d7d1585a0eaa8521991ad97a52fd89ddf17f669662"
+    },
+    {
+      "period": "2025-03",
+      "manifest": "data/metadata/bts_2025_03_manifest.json",
+      "manifest_sha256": "119ca1a72783e1123f00a137cb5cff7f1d817dc7926af9f06870a9871777591e",
+      "quality_report": "data/metadata/bts_2025_03_quality.json",
+      "quality_report_sha256": "80622708ddc9f0ac2b3c90e814ae134ba93aff7e77ecdd26e3dc03bb3c4fa565"
+    },
+    {
+      "period": "2025-04",
+      "manifest": "data/metadata/bts_2025_04_manifest.json",
+      "manifest_sha256": "ac6774c7c47468055fb175518dd4966a5cfce03630057e2d581b78cd0c5f1996",
+      "quality_report": "data/metadata/bts_2025_04_quality.json",
+      "quality_report_sha256": "71bc86dde1267a2d9f32c352d60c9bcf29e52b4f69b969e5cd5f6e748d5f22b9"
+    },
+    {
+      "period": "2025-05",
+      "manifest": "data/metadata/bts_2025_05_manifest.json",
+      "manifest_sha256": "7c957c14b2f612c62424561b1c177da7e07beebda145e536e7751c3d17693295",
+      "quality_report": "data/metadata/bts_2025_05_quality.json",
+      "quality_report_sha256": "a9eb0b9ebebd01e54b23fed2557729549bae86b54149df12f35e3c4dc92296bf"
+    },
+    {
+      "period": "2025-06",
+      "manifest": "data/metadata/bts_2025_06_manifest.json",
+      "manifest_sha256": "df45f983e6d7722f0e7d58f9e5bf2fa8097c9a58ce2fcf1078cd1a24a4017c7a",
+      "quality_report": "data/metadata/bts_2025_06_quality.json",
+      "quality_report_sha256": "be6c208391bb095a73dfed33167014e018ba8db63cac9644071bbfa12482c665"
+    },
+    {
+      "period": "2025-07",
+      "manifest": "data/metadata/bts_2025_07_manifest.json",
+      "manifest_sha256": "276999b8f51445bb06fd9be061f92fc833d7564b87c825c09d85f5d882f0c374",
+      "quality_report": "data/metadata/bts_2025_07_quality.json",
+      "quality_report_sha256": "04a97431f9a4e1a23f85902e5a34962f28c93c365aacb81c1953749c8d2d9f4a"
+    },
+    {
+      "period": "2025-08",
+      "manifest": "data/metadata/bts_2025_08_manifest.json",
+      "manifest_sha256": "f9caac54b55c5f14360b14a1b56898a7d9c06920e2298af9e3e6ddf887d458ce",
+      "quality_report": "data/metadata/bts_2025_08_quality.json",
+      "quality_report_sha256": "713e267610a1eb25e7f3b954c392ba9bb15d3c0cd7101b0e1a1bca16edf8dfc0"
+    },
+    {
+      "period": "2025-09",
+      "manifest": "data/metadata/bts_2025_09_manifest.json",
+      "manifest_sha256": "9465921201596c571ec0444fee00113f9e5b7aa2b0d9854009792798d800bffc",
+      "quality_report": "data/metadata/bts_2025_09_quality.json",
+      "quality_report_sha256": "2277e58907bdc0615053046fe343e128bb4d79bde609d132a55281fb5c209b28"
+    },
+    {
+      "period": "2025-10",
+      "manifest": "data/metadata/bts_2025_10_manifest.json",
+      "manifest_sha256": "f42aded71915632c27ec5effceb057f2da8e3e01b400cdee686d3ffdafd6ec0b",
+      "quality_report": "data/metadata/bts_2025_10_quality.json",
+      "quality_report_sha256": "98185c2aa81cd134cf85f4b7dcbabfa55fe93bce22e02c181db2e5724b2b823f"
+    },
+    {
+      "period": "2025-11",
+      "manifest": "data/metadata/bts_2025_11_manifest.json",
+      "manifest_sha256": "0dc823cb07a08f11a33dfaf7a408a2e677c4f8e1aa9abf54aef744587274a913",
+      "quality_report": "data/metadata/bts_2025_11_quality.json",
+      "quality_report_sha256": "d70175048393b31595d4050daf30f723a4b73d70a8ae301187830f43bedbb73f"
+    },
+    {
+      "period": "2025-12",
+      "manifest": "data/metadata/bts_2025_12_manifest.json",
+      "manifest_sha256": "e3574aeaf163aa9e7353472ce5892dcca8a6e9354dc840d902f6fc27dfafde86",
+      "quality_report": "data/metadata/bts_2025_12_quality.json",
+      "quality_report_sha256": "f9bc64415cad0aa648fdd04f4dd790b7765337340bec6cb5c956cd72ae2ead6e"
+    }
+  ],
+  "limitations": [
+    "Reported US domestic reporting-carrier flights; not all global or all US aviation.",
+    "Flight-local clock times do not imply UTC timestamps.",
+    "Comparisons are unadjusted for route and operating mix.",
+    "No prediction model has been trained or evaluated."
+  ],
+  "output_files": [
+    {
+      "path": "data/processed/2025/airline_operations.duckdb",
+      "bytes": 1122775040,
+      "sha256": "112f0fe65d2426f4ebfc12bbd66cf69f2146a2230ce75e8b97f11167ea32c058"
+    },
+    {
+      "path": "data/processed/2025/tableau_flights.csv",
+      "bytes": 1750846671,
+      "sha256": "ec57a31fd2fcf9818341cac9ec0daec206d7e8d4700ee7f12900407d8f2fe38b"
+    },
+    {
+      "path": "data/processed/2025/daily_operations.csv",
+      "bytes": 209407,
+      "sha256": "55f62a2fa721675b01ca5c8de3415ff4959cbf793d9fdd6450d62d5d9768b7e6"
+    },
+    {
+      "path": "data/processed/2025/flights.parquet",
+      "bytes": 488588849,
+      "sha256": "ec26582e843c56f8ad34c8e1f0ff75361b04509e3deea4b44e6e9358bf16437d"
+    }
+  ],
+  "build_inputs": [
+    {
+      "path": "src/prepare_year.py",
+      "sha256": "8b30f140f88adfd2a109f4bef6366e866484a7083a70772151dc6c39bf9aa99c"
+    },
+    {
+      "path": "src/run_year.py",
+      "sha256": "6e8493edfece0f43247fd7d043b5db4bc4d7bb320d4935702557795a585dfbe2"
+    },
+    {
+      "path": "src/prepare_data.py",
+      "sha256": "e1284f401fa05c7544636da536d1fcaa5a6b36506bfd327f6e163826ecc0065e"
+    },
+    {
+      "path": "src/schema.py",
+      "sha256": "64e892408176aafd203816615d200037b569c7182ba73993def5e3648d281a5a"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+category,reported_delay_minutes,flights_with_complete_cause_reporting,flights_with_positive_category_minutes,share_of_reported_minutes
+Late aircraft,43862971,1534638,774405,0.3918624018260659
+Air carrier,36326377,1534638,805311,0.3245320829010684
+National aviation system,24483761,1534638,793120,0.21873268436821938
+Weather,7108714,1534638,100103,0.06350773051680836
+Security,152802,1534638,5100,0.0013651003878379902

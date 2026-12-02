@@ -1,4 +1,6 @@
 .DS_Store
+# iCloud eviction placeholders are local filesystem metadata, not project files.
+*.icloud
 .venv/
 __pycache__/
 *.py[cod]
@@ -26,3 +28,5 @@ __pycache__/
 # Tableau recovery and lock files are temporary session state.
 /tableau/*.twbr
 /tableau/.~*
+# Native authoring support folders can contain extracted data. Keep them local.
+/tableau/* Files/

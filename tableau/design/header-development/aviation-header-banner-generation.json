@@ -1,0 +1,16 @@
+{
+  "asset": "aviation-header-banner-1200x116.png",
+  "tool": "built-in image_gen",
+  "prompt": "Use case: stylized-concept. Asset type: production artwork for a very shallow panoramic Tableau dashboard header, ultimately displayed at exactly 1200 x 116 pixels. Generate a wide landscape 3:1 master image with a deliberate central horizontal crop-safe strip. The final header is obtained by taking ONLY the central 29% of the image height, spanning y=35.5% through y=64.5%, so ALL essential subjects must be completely within that middle strip. Above and below this strip render only nonessential pale lilac sky/cloud continuation. Design the middle strip as a polished panoramic aviation banner: pale lilac #F2EDF9 and warm ivory sky, luminous refined realistic cotton clouds, one elegant realistic white passenger jet with a plum-purple tail facing right, and a fine violet dashed curving flight route. Jet centred around x=83%, y=48%, its entire silhouette fits x=74% to 92%, y=41% to 55%. Aircraft should have clear realistic wings and engines, small enough to fit wholly in the safe band. Clouds should sit along the bottom edge of the safe band, fluffy at right and fade gradually to VERY subtle near-white cloud wisps under the left title area. The leftmost 48% of the safe band must be light and quiet with soft cloud texture only, suitable for readable dark plum title text over it; no airplane or dark route on this leftmost region. Dashed route begins x=43% y=59%, gently rises to x=64% y=43%, ending behind the jet x=77% y=48%, with two tiny purple waypoints. Richer lilac cloud detail on the right, some warm blush illumination, NO blue/cyan. Soft dimensional cloud realism, premium airy editorial design, clean feathered atmosphere. Completely opaque background. No text, no logos, no dashboard UI, no border, no watermark. Never put the airplane in the top third; keep it in the CENTRAL crop-safe strip exactly as specified.",
+  "export": "Crop central panorama to target aspect ratio; resize to exactly 1200x116; artwork not stretched.",
+  "tableau": {
+    "X": 0,
+    "Y": 0,
+    "W": 1200,
+    "H": 116,
+    "fit_image": true,
+    "center_image": true,
+    "padding": 0,
+    "title_layer": "above image with transparent background"
+  }
+}

@@ -12,7 +12,7 @@ import duckdb
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
-from prepare_data import duplicates, output_reconciliation, validate_source_tokens
+from prepare_data import duplicates, output_reconciliation, validate_source_tokens, validate_staging
 from schema import identifier, source_types
 
 
@@ -30,7 +30,9 @@ class FlightPreparationTests(unittest.TestCase):
             "(source_record_number BIGINT, source_file VARCHAR, "
             + ", ".join(f"{identifier(name)} {kind}" for name, kind in self.types.items()) + ")"
         )
-        self.connection.execute("CREATE TABLE staging.source_quality_issues(source_record_number BIGINT)")
+        self.connection.execute("""CREATE TABLE staging.source_quality_issues(
+            source_record_number BIGINT, source_field VARCHAR, issue_code VARCHAR, observed_value VARCHAR
+        )""")
 
     def tearDown(self):
         self.connection.close()
@@ -86,11 +88,88 @@ class FlightPreparationTests(unittest.TestCase):
 
     def test_measurement_issue_flags_a_flight_without_removing_it(self):
         self.flight(Diverted=True, ArrDelay=None, DivActualElapsedTime=-175)
-        self.connection.execute("INSERT INTO staging.source_quality_issues VALUES (1)")
+        self.connection.execute("INSERT INTO staging.source_quality_issues(source_record_number) VALUES (1)")
         self.clean()
         self.assertEqual(self.connection.execute(
             "SELECT count(*), bool_and(has_source_quality_issue) FROM analytics.flights"
         ).fetchone(), (1, True))
+
+    def test_cancelled_missing_scheduled_elapsed_is_retained_null_and_flagged(self):
+        self.flight(Cancelled=True, ArrDelay=None, CRSElapsedTime=None)
+        self.connection.execute("DROP TABLE staging.source_quality_issues")
+        self.connection.execute("CREATE TEMP TABLE raw_tokens AS SELECT " + ", ".join(
+            f"CAST({identifier(name)} AS VARCHAR) AS {identifier(name)}" for name in self.types
+        ) + " FROM staging.source_flights")
+        validate_staging(self.connection, self.types)
+        self.clean()
+        self.assertEqual(self.connection.execute("""
+            SELECT scheduled_elapsed_minutes, scheduled_flight_count, cancelled_flight_count,
+                eligible_arrival_count, has_source_quality_issue FROM analytics.flights
+        """).fetchone(), (None, 1, 1, 0, True))
+        self.assertEqual(self.connection.execute("""
+            SELECT source_field, issue_code, observed_value FROM staging.source_quality_issues
+        """).fetchone(), ("CRSElapsedTime", "missing_scheduled_elapsed_on_cancelled_flight", None))
+        self.connection.execute((ROOT / "sql/02_dimensions_and_exports.sql").read_text())
+        checks = dict(self.connection.execute((ROOT / "sql/03_quality_checks.sql").read_text()).fetchall())
+        self.assertEqual(checks["missing_required_identity_or_schedule"], 0)
+
+    def test_completed_missing_scheduled_elapsed_still_fails_required_field_check(self):
+        self.flight(CRSElapsedTime=None)
+        self.clean()
+        self.connection.execute((ROOT / "sql/02_dimensions_and_exports.sql").read_text())
+        checks = dict(self.connection.execute((ROOT / "sql/03_quality_checks.sql").read_text()).fetchall())
+        self.assertEqual(checks["missing_required_identity_or_schedule"], 1)
+
+    def test_missing_arrival_outcome_is_scheduled_but_not_an_eligible_or_on_time_arrival(self):
+        self.flight(ArrDelay=None)
+        self.connection.execute("DROP TABLE staging.source_quality_issues")
+        self.connection.execute("CREATE TEMP TABLE raw_tokens AS SELECT " + ", ".join(
+            f"CAST({identifier(name)} AS VARCHAR) AS {identifier(name)}" for name in self.types
+        ) + " FROM staging.source_flights")
+        validate_staging(self.connection, self.types)
+        self.clean()
+        self.assertEqual(self.connection.execute("""
+            SELECT scheduled_flight_count, cancelled_flight_count, diverted_flight_count,
+                eligible_arrival_count, on_time_arrival_count, delayed_arrival_count,
+                arrival_delayed_15, arrival_delay_minutes, has_source_quality_issue
+            FROM analytics.flights
+        """).fetchone(), (1, 0, 0, 0, 0, 0, None, None, True))
+        self.connection.execute((ROOT / "sql/02_dimensions_and_exports.sql").read_text())
+        checks = dict(self.connection.execute((ROOT / "sql/03_quality_checks.sql").read_text()).fetchall())
+        self.assertEqual(checks["unflagged_completed_missing_arrival_outcome"], 0)
+
+    def test_missing_arrival_outcome_without_its_explicit_warning_fails(self):
+        self.flight(ArrDelay=None)
+        self.clean()
+        self.connection.execute((ROOT / "sql/02_dimensions_and_exports.sql").read_text())
+        checks = dict(self.connection.execute((ROOT / "sql/03_quality_checks.sql").read_text()).fetchall())
+        self.assertEqual(checks["unflagged_completed_missing_arrival_outcome"], 1)
+
+    def test_negative_scheduled_duration_is_preserved_flagged_and_not_a_delay(self):
+        self.flight(CRSElapsedTime=-60, ArrDelay=218, ArrDel15=True, CarrierDelay=218,
+                    WeatherDelay=0, NASDelay=0, SecurityDelay=0, LateAircraftDelay=0)
+        self.connection.execute("DROP TABLE staging.source_quality_issues")
+        self.connection.execute("CREATE TEMP TABLE raw_tokens AS SELECT " + ", ".join(
+            f"CAST({identifier(name)} AS VARCHAR) AS {identifier(name)}" for name in self.types
+        ) + " FROM staging.source_flights")
+        validate_staging(self.connection, self.types)
+        self.clean()
+        self.assertEqual(self.connection.execute("""
+            SELECT scheduled_elapsed_minutes, arrival_delay_minutes, scheduled_flight_count,
+                eligible_arrival_count, delayed_arrival_count, has_source_quality_issue
+            FROM analytics.flights
+        """).fetchone(), (-60, 218, 1, 1, 1, True))
+        self.connection.execute((ROOT / "sql/02_dimensions_and_exports.sql").read_text())
+        checks = dict(self.connection.execute((ROOT / "sql/03_quality_checks.sql").read_text()).fetchall())
+        self.assertEqual(checks["negative_core_measure"], 0)
+        self.assertEqual(checks["unflagged_negative_scheduled_duration"], 0)
+
+    def test_unflagged_negative_scheduled_duration_fails(self):
+        self.flight(CRSElapsedTime=-60)
+        self.clean()
+        self.connection.execute((ROOT / "sql/02_dimensions_and_exports.sql").read_text())
+        checks = dict(self.connection.execute((ROOT / "sql/03_quality_checks.sql").read_text()).fetchall())
+        self.assertEqual(checks["unflagged_negative_scheduled_duration"], 1)
 
     def test_invalid_tokens_are_rejected_instead_of_rounded(self):
         for name, kind, invalid in [

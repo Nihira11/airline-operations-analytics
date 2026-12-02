@@ -1,0 +1,26 @@
+{
+  "asset": "aviation-header-banner-1200x110.png",
+  "artwork_tool": "built-in image_gen",
+  "generation_prompt_file": "../../design/header-development/aviation-header-banner-generation.json",
+  "export": {
+    "width": 1200,
+    "height": 110,
+    "source_crop": {
+      "left": 0,
+      "top": 262,
+      "width": 2172,
+      "height": 199
+    },
+    "method": "crop to panoramic ratio then proportional resize"
+  },
+  "tableau": {
+    "X": 0,
+    "Y": 0,
+    "W": 1200,
+    "H": 110,
+    "inner_padding": 0,
+    "outer_padding": 0,
+    "fit_image": true,
+    "center_image": true
+  }
+}

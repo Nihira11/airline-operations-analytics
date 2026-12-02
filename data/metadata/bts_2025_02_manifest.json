@@ -1,0 +1,36 @@
+{
+  "dataset": "BTS Reporting Carrier On-Time Performance (1987-present)",
+  "publisher": "US Department of Transportation, Bureau of Transportation Statistics",
+  "period": "2025-02",
+  "source_url": "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_2.zip",
+  "source_directory_url": "https://transtats.bts.gov/PREZIP/",
+  "field_definitions_url": "https://www.transtats.bts.gov/DL_SelectFields.aspx?QO_fu146_anzr=%5D&gnoyr_VQ=FGJ",
+  "download_completed_at_utc": "2026-10-22T11:02:34.264568+00:00",
+  "download_timestamp_basis": "Archive last-write time on initial acquisition",
+  "archive": {
+    "path": "data/raw/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_2.zip",
+    "bytes": 25302583,
+    "sha256": "12dc8dbdb3c8b3c20d4c00a8b188196ae202f781a8760871ae502a9c733d0ecd",
+    "crc_integrity_check": "passed"
+  },
+  "members": [
+    {
+      "path": "data/raw/2025-02/On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2025_2.csv",
+      "bytes": 228245475,
+      "sha256": "fd6b7aa423cfe89be9d8dfa9374ffe23e6d42ea306b710b58313dba0ca0cfa0e",
+      "zip_crc32": "8ce52789"
+    },
+    {
+      "path": "data/raw/2025-02/readme.html",
+      "bytes": 12152,
+      "sha256": "0ba795b87d903d1b556ea93c19924cab0d240deb478e53a2f551b37ea6686867",
+      "zip_crc32": "9e76459b"
+    }
+  ],
+  "selection": "Complete monthly pre-zipped file; no fields or rows filtered",
+  "raw_transformations": "None; archive members extracted byte-for-byte",
+  "row_count": 504884,
+  "named_column_count": 109,
+  "profile_path": "data/metadata/bts_2025_02_profile.json",
+  "dictionary_path": "data/metadata/bts_2025_02_dictionary.json"
+}

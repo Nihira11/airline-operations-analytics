@@ -1,0 +1,13 @@
+Dashboard background: #F2EDF9
+Chart panels: #FCFAFF
+KPI cards: #E5D9F2
+Filter strip: #EDE3F7
+Headings and KPI numbers: #392445
+Axis labels and secondary text: #705978
+Violet bars, line, icons: #8552B3
+Rose bars: #C76688
+Dividers: #C9B4DE
+Horizontal gridlines: #E5D9F2
+Vertical gridlines: #EEE6F5
+Axis lines: #BCA3D2
+Heatmap: low #C76688, middle #FCFAFF, high #8552B3

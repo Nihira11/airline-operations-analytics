@@ -1,0 +1,2 @@
+# Preserve Tableau-exported XML byte-for-byte, including its native CRLF layout.
+tableau/*.twb -text whitespace=-blank-at-eol,cr-at-eol

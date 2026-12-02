@@ -1,0 +1,241 @@
+{
+  "period": "2025-11",
+  "status": "passed_with_warnings",
+  "duckdb_version": "1.5.6",
+  "source_manifest": "data/metadata/bts_2025_11_manifest.json",
+  "source_csv_sha256": "6d6d63f3bb312a6695d4a8b17958bc47e4e71fdf7396ec882c9c9a61faa6efc2",
+  "source_named_fields_retained": 109,
+  "source_rows": 570550,
+  "cleaned_rows": 570550,
+  "rows_removed": 0,
+  "duplicate_checks": {
+    "exact_source_records": {
+      "duplicate_groups": 0,
+      "excess_records": 0
+    },
+    "date_carrier_flight_route": {
+      "duplicate_groups": 0,
+      "excess_records": 0
+    },
+    "date_carrier_flight_route_scheduled_departure": {
+      "duplicate_groups": 0,
+      "excess_records": 0
+    }
+  },
+  "quality_checks": {
+    "missing_required_identity_or_schedule": 0,
+    "calendar_mismatch": 0,
+    "invalid_core_codes_or_identifiers": 0,
+    "invalid_cancel_code": 0,
+    "overlapping_cancelled_and_diverted": 0,
+    "unflagged_completed_missing_arrival_outcome": 0,
+    "ineligible_has_prediction_label": 0,
+    "eligible_missing_or_wrong_prediction_label": 0,
+    "arrival_count_partition": 0,
+    "duplicate_flight_id": 0,
+    "airport_dimension_key_conflicts": 0,
+    "airline_dimension_key_conflicts": 0,
+    "missing_airline_dimension_join": 0,
+    "missing_airport_dimension_join": 0,
+    "source_delay_indicator_mismatch": 0,
+    "source_clipped_delay_mismatch": 0,
+    "invalid_source_flight_count": 0,
+    "negative_core_measure": 0,
+    "unflagged_negative_scheduled_duration": 0,
+    "row_count_difference_from_acquisition": 0,
+    "joined_export_row_count_difference": 0,
+    "records_outside_requested_month": 0
+  },
+  "nonnegative_source_field_violation_counts": {
+    "ActualElapsedTime": 0,
+    "AirTime": 0,
+    "ArrDelayMinutes": 0,
+    "CRSElapsedTime": 4,
+    "CarrierDelay": 0,
+    "DOT_ID_Reporting_Airline": 0,
+    "DayOfWeek": 0,
+    "DayofMonth": 0,
+    "DepDelayMinutes": 0,
+    "DestAirportID": 0,
+    "DestAirportSeqID": 0,
+    "DestCityMarketID": 0,
+    "DestWac": 0,
+    "Distance": 0,
+    "DistanceGroup": 0,
+    "Div1AirportID": 0,
+    "Div1AirportSeqID": 0,
+    "Div1LongestGTime": 0,
+    "Div1TotalGTime": 0,
+    "Div2AirportID": 0,
+    "Div2AirportSeqID": 0,
+    "Div2LongestGTime": 0,
+    "Div2TotalGTime": 0,
+    "Div3AirportID": 0,
+    "Div3AirportSeqID": 0,
+    "Div3LongestGTime": 0,
+    "Div3TotalGTime": 0,
+    "Div4AirportID": 0,
+    "Div4AirportSeqID": 0,
+    "Div4LongestGTime": 0,
+    "Div4TotalGTime": 0,
+    "Div5AirportID": 0,
+    "Div5AirportSeqID": 0,
+    "Div5LongestGTime": 0,
+    "Div5TotalGTime": 0,
+    "DivActualElapsedTime": 0,
+    "DivAirportLandings": 0,
+    "DivDistance": 0,
+    "Flights": 0,
+    "LateAircraftDelay": 0,
+    "LongestAddGTime": 0,
+    "Month": 0,
+    "NASDelay": 0,
+    "OriginAirportID": 0,
+    "OriginAirportSeqID": 0,
+    "OriginCityMarketID": 0,
+    "OriginWac": 0,
+    "Quarter": 0,
+    "SecurityDelay": 0,
+    "TaxiIn": 0,
+    "TaxiOut": 0,
+    "TotalAddGTime": 0,
+    "WeatherDelay": 0,
+    "Year": 0
+  },
+  "source_measurement_issues": [
+    {
+      "source_record_number": 52880,
+      "source_field": "CRSElapsedTime",
+      "issue_code": "negative_nonnegative_measure",
+      "observed_value": "-60"
+    },
+    {
+      "source_record_number": 491825,
+      "source_field": "CRSElapsedTime",
+      "issue_code": "negative_nonnegative_measure",
+      "observed_value": "-85"
+    },
+    {
+      "source_record_number": 534601,
+      "source_field": "CRSElapsedTime",
+      "issue_code": "negative_nonnegative_measure",
+      "observed_value": "-99"
+    },
+    {
+      "source_record_number": 534605,
+      "source_field": "CRSElapsedTime",
+      "issue_code": "negative_nonnegative_measure",
+      "observed_value": "-67"
+    }
+  ],
+  "source_null_counts_preserved": true,
+  "summary_counts": {
+    "scheduled_flight_count": 570550,
+    "cancelled_flight_count": 14195,
+    "diverted_flight_count": 1059,
+    "eligible_arrival_count": 555296,
+    "on_time_arrival_count": 441126,
+    "delayed_arrival_count": 114170
+  },
+  "source_2400_counts": {
+    "ArrTime": 292,
+    "CRSArrTime": 0,
+    "CRSDepTime": 0,
+    "DepTime": 43,
+    "Div1WheelsOff": 0,
+    "Div1WheelsOn": 2,
+    "Div2WheelsOff": 0,
+    "Div2WheelsOn": 0,
+    "Div3WheelsOff": 0,
+    "Div3WheelsOn": 0,
+    "Div4WheelsOff": 0,
+    "Div4WheelsOn": 0,
+    "Div5WheelsOff": 0,
+    "Div5WheelsOn": 0,
+    "FirstDepTime": 1,
+    "WheelsOff": 94,
+    "WheelsOn": 237
+  },
+  "signed_delay_ranges_minutes": {
+    "arrival_min": -74,
+    "arrival_max": 2733,
+    "departure_min": -55,
+    "departure_max": 2726
+  },
+  "dimensions": {
+    "airports": 340,
+    "airlines": 14,
+    "provenance": "Observed source-month mappings; not externally enriched master data"
+  },
+  "exports": [
+    {
+      "path": "data/processed/2025-11/flights.parquet",
+      "row_count": 570550,
+      "row_reconciliation": "exact match in both directions"
+    },
+    {
+      "path": "data/processed/2025-11/tableau_flights.csv",
+      "row_count": 570550,
+      "row_reconciliation": "exact match in both directions"
+    },
+    {
+      "path": "data/processed/2025-11/daily_operations.csv",
+      "row_count": 420,
+      "row_reconciliation": "exact match in both directions"
+    }
+  ],
+  "limitations": [
+    "2025-11 only; candidate flight key uniqueness is checked per input month.",
+    "Local clock times cannot establish UTC timestamps or cross-airport elapsed durations.",
+    "Statistical outliers are retained; no unsupported upper-bound clipping is applied.",
+    "Cancellation/diversion rows have NULL prediction labels, not negative labels."
+  ],
+  "output_files": [
+    {
+      "path": "data/processed/2025-11/airline_operations.duckdb",
+      "bytes": 94121984,
+      "sha256": "94e70cb8c6cc3ab648d6f38f3b320f213f1853e7b1746dab537f2cd44534f4d4"
+    },
+    {
+      "path": "data/processed/2025-11/flights.parquet",
+      "bytes": 33037614,
+      "sha256": "3f92ff6af3834faf5d61c078fb21df1cbc20619fe62a97c472aa06ff714c4fc8"
+    },
+    {
+      "path": "data/processed/2025-11/tableau_flights.csv",
+      "bytes": 142606965,
+      "sha256": "a05302aed1e378de79706f96bc61d9b791e27d5562dde4799b6dca87cc9feb6b"
+    },
+    {
+      "path": "data/processed/2025-11/daily_operations.csv",
+      "bytes": 17371,
+      "sha256": "ebffd95a5badba80df7248bb557718d5c014faa4b918f512e450b42ebfa00324"
+    }
+  ],
+  "build_inputs": [
+    {
+      "path": "requirements.txt",
+      "sha256": "afa5bd1cbd0d0be1318c3e8992b31f1deae587e80425877fc7dee2fee0d1572f"
+    },
+    {
+      "path": "src/schema.py",
+      "sha256": "64e892408176aafd203816615d200037b569c7182ba73993def5e3648d281a5a"
+    },
+    {
+      "path": "src/prepare_data.py",
+      "sha256": "e1284f401fa05c7544636da536d1fcaa5a6b36506bfd327f6e163826ecc0065e"
+    },
+    {
+      "path": "sql/01_clean_flights.sql",
+      "sha256": "36685a4d1feaafdeecd08da2bc1cef5a1edd4d92547ad1e00e58df666ba93d09"
+    },
+    {
+      "path": "sql/02_dimensions_and_exports.sql",
+      "sha256": "02eb5e7b0bac6bf2d7794e053a2b02434e2d6a93ddfbd3e72ff8d4bd98ff0dd3"
+    },
+    {
+      "path": "sql/03_quality_checks.sql",
+      "sha256": "169be144469657f436390cfa28255b66dd7778abc812e96d8fa1babf4b822d10"
+    }
+  ]
+}

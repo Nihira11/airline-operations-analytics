@@ -28,7 +28,7 @@
     "invalid_core_codes_or_identifiers": 0,
     "invalid_cancel_code": 0,
     "overlapping_cancelled_and_diverted": 0,
-    "completed_missing_arrival_outcome": 0,
+    "unflagged_completed_missing_arrival_outcome": 0,
     "ineligible_has_prediction_label": 0,
     "eligible_missing_or_wrong_prediction_label": 0,
     "arrival_count_partition": 0,
@@ -41,6 +41,7 @@
     "source_clipped_delay_mismatch": 0,
     "invalid_source_flight_count": 0,
     "negative_core_measure": 0,
+    "unflagged_negative_scheduled_duration": 0,
     "row_count_difference_from_acquisition": 0,
     "joined_export_row_count_difference": 0,
     "records_outside_requested_month": 0
@@ -166,7 +167,7 @@
     }
   ],
   "limitations": [
-    "January 2025 only; candidate flight key uniqueness is checked per input month.",
+    "2025-01 only; candidate flight key uniqueness is checked per input month.",
     "Local clock times cannot establish UTC timestamps or cross-airport elapsed durations.",
     "Statistical outliers are retained; no unsupported upper-bound clipping is applied.",
     "Cancellation/diversion rows have NULL prediction labels, not negative labels."
@@ -174,8 +175,8 @@
   "output_files": [
     {
       "path": "data/processed/2025-01/airline_operations.duckdb",
-      "bytes": 87568384,
-      "sha256": "f29514b98bfb8187393fd9d4944c3cb4d61879b6d318fa3e47deeb06e3c43f95"
+      "bytes": 87830528,
+      "sha256": "b6fd62661cc7c0d040531e71bb10909c07a119dcb2933f9041bd15f73cd72324"
     },
     {
       "path": "data/processed/2025-01/flights.parquet",
@@ -204,7 +205,7 @@
     },
     {
       "path": "src/prepare_data.py",
-      "sha256": "172eb780b1fa5efceb823d9297ec7bcf39a6a2c6941d1a4f8c86c5653b2787fd"
+      "sha256": "e1284f401fa05c7544636da536d1fcaa5a6b36506bfd327f6e163826ecc0065e"
     },
     {
       "path": "sql/01_clean_flights.sql",
@@ -216,7 +217,15 @@
     },
     {
       "path": "sql/03_quality_checks.sql",
-      "sha256": "309044dbdbe9aa7eb8742a7e3794505025d736f4fc2f409f501ebead614fe8a6"
+      "sha256": "169be144469657f436390cfa28255b66dd7778abc812e96d8fa1babf4b822d10"
+    }
+  ],
+  "quality_rule_revalidations": [
+    {
+      "previous_rules_sha256": "f8fcc15552dcb8c8f01050bea3998d9f24aee25b9b2ba54c1890cfaf2a2d40c4",
+      "rules_sha256": "169be144469657f436390cfa28255b66dd7778abc812e96d8fa1babf4b822d10",
+      "method": "Read-only SQL checks against checksum-verified prepared tables",
+      "rows_altered": 0
     }
   ]
 }

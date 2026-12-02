@@ -1,0 +1,54 @@
+{
+  "captured_on": "2026-10-23",
+  "method": "Tableau Public native PNG export, unfiltered, requested 1200 x 900 dashboard plus Tableau branding footer; no generated/recreated charts",
+  "screenshots": [
+    {
+      "period": "2025",
+      "dashboard": "01OperationsOverview",
+      "path": "reports/2025/dashboard_screenshots/01-operations-overview.png",
+      "source_url": "https://public.tableau.com/views/AirlineOperations2025/01OperationsOverview.png?:showVizHome=no&:size=1200,900&:refresh=yes",
+      "sha256": "905890f3dc10c6cac3d717f46ecb24e23b863ef95887db6038407c0e2f1706a4",
+      "bytes": 336853
+    },
+    {
+      "period": "2025",
+      "dashboard": "02DisruptionHotspots",
+      "path": "reports/2025/dashboard_screenshots/02-disruption-hotspots.png",
+      "source_url": "https://public.tableau.com/views/AirlineOperations2025/02DisruptionHotspots.png?:showVizHome=no&:size=1200,900&:refresh=yes",
+      "sha256": "18e5a9960374dd9bb24fc8f357a5791488d38a9ec6afec2baf9b046c664ecfb4",
+      "bytes": 319873
+    },
+    {
+      "period": "2025",
+      "dashboard": "03DelayDiagnostics",
+      "path": "reports/2025/dashboard_screenshots/03-delay-diagnostics.png",
+      "source_url": "https://public.tableau.com/views/AirlineOperations2025/03DelayDiagnostics.png?:showVizHome=no&:size=1200,900&:refresh=yes",
+      "sha256": "203ce94dba7d2dee3431d12c037f1826029f6dace8c57491ce7221e697b41bc9",
+      "bytes": 324542
+    },
+    {
+      "period": "2025-01",
+      "dashboard": "01OperationsOverview",
+      "path": "reports/2025-01/dashboard_screenshots/01-operations-overview.png",
+      "source_url": "https://public.tableau.com/views/AirlineOperationsJanuary2025/01OperationsOverview.png?:showVizHome=no&:size=1200,900&:refresh=yes",
+      "sha256": "ea8a376c37ed169af11e78418bde96d43fe90ec8336775b1672e8e34e5e6fa24",
+      "bytes": 307383
+    },
+    {
+      "period": "2025-01",
+      "dashboard": "02DisruptionHotspots",
+      "path": "reports/2025-01/dashboard_screenshots/02-disruption-hotspots.png",
+      "source_url": "https://public.tableau.com/views/AirlineOperationsJanuary2025/02DisruptionHotspots.png?:showVizHome=no&:size=1200,900&:refresh=yes",
+      "sha256": "aed18666b98855947486a67417ba306eae1068026c364e8169c627d69b45994e",
+      "bytes": 315956
+    },
+    {
+      "period": "2025-01",
+      "dashboard": "03DelayDiagnostics",
+      "path": "reports/2025-01/dashboard_screenshots/03-delay-diagnostics.png",
+      "source_url": "https://public.tableau.com/views/AirlineOperationsJanuary2025/03DelayDiagnostics.png?:showVizHome=no&:size=1200,900&:refresh=yes",
+      "sha256": "62f5a9ee74e3130755515a125c19bcbd72fd0b8485fa3cb0c92e9fa542484396",
+      "bytes": 324870
+    }
+  ]
+}

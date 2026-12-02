@@ -1,16 +1,18 @@
 # Airline reliability in January 2025
 
+This is the original monthly pilot. See the completed [2025 case study](../2025/case_study.md) for annual findings.
+
 An airline operations team needs to know where to investigate disruption, how many flights are affected, and whether comparisons reflect different operating networks. This analysis covers 539,747 US domestic flight records reported to the Bureau of Transportation Statistics for January 2025. Arrival reliability was 81.21%; cancellations affected 3.02% of scheduled flights. The results support reviewing the January 10 cancellation spike, high delay volumes on flights departing Denver, and reported air-carrier and late-aircraft delay categories.
 
 ## Business question and scope
 
-Where were disruptions concentrated, and which dates, origins, routes, and departure windows warrant operational review? The intended decisions are investigation priorities and disruption planning. These are descriptive observations from one reporting month. Annual rankings and the prediction extension belong to a later release.
+Where were disruptions concentrated, and which dates, origins, routes, and departure windows warrant operational review? The intended decisions are investigation priorities and disruption planning. These are descriptive observations from one reporting month. Annual findings are reported separately in the 2025 case study; prediction is outside the descriptive release.
 
 The [official BTS monthly archive](https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_1.zip) contains 14 reporting carriers, 329 airports, and 5,649 directional routes. A reporting carrier may operate flights sold under another brand; the carrier field is not a marketing-airline label. This is the selected BTS reporting population, not all flights worldwide.
 
 ## Data preparation and metric definitions
 
-Python downloads and inventories the complete archive. SQL in DuckDB produces typed source and analytical tables, observed airport/carrier dimensions, and dashboard exports. All 539,747 records remain in the data. Source and output checksums, duplicate checks, 21 core quality checks, and comparisons of every exported row make the process auditable.
+Python downloads and inventories the complete archive. SQL in DuckDB produces typed source and analytical tables, observed airport/carrier dimensions, and dashboard exports. All 539,747 records remain in the data. Source and output checksums, duplicate checks, 22 core quality checks, and comparisons of every exported row make the process auditable.
 
 One source record reports a negative diverted elapsed time. It is retained and flagged; that unused measurement does not enter the core reliability metrics. Signed early-arrival delays remain negative. Cancellations and diversions retain missing arrival-delay labels rather than becoming on-time flights.
 
@@ -53,7 +55,7 @@ The UA/WN comparison spans 123 shared routes and 261 strata. The resulting point
 
 [View the three interactive January dashboards on Tableau Public](https://public.tableau.com/app/profile/nihira.sharma/viz/AirlineOperationsJanuary2025/01OperationsOverview). Use the tabs to switch between Operations Overview, Disruption Hotspots, and Delay Diagnostics.
 
-The analytics handoff includes a reproducible acquisition/preparation pipeline, ten reconciled SQL result exports, explicit denominator definitions, static figures, source/quality metadata, and a [Tableau build guide](../../docs/tableau_guide.md). The project owner has authored three dashboards in the [downloadable January workbook](https://github.com/Nihira11/airline-operations-analytics/raw/refs/heads/main/tableau/Airline%20Operations%20January%202025.twbx), which includes its data extract and images. View the screenshots of [Operations Overview](dashboard_screenshots/01-operations-overview.png), [Disruption Hotspots](dashboard_screenshots/02-disruption-hotspots.png), and [Delay Diagnostics](dashboard_screenshots/03-delay-diagnostics.png). The static figures earlier in this case study are separate SQL-analysis outputs. Final interaction and package reopen checks remain in the [Tableau progress notes](../../docs/tableau_progress.md).
+The analytics handoff includes a reproducible acquisition/preparation pipeline, ten reconciled SQL result exports, explicit denominator definitions, static figures, source/quality metadata, and a [Tableau build guide](../../docs/tableau_guide.md). The project owner has authored three dashboards in the [downloadable January workbook](https://github.com/Nihira11/airline-operations-analytics/raw/refs/heads/main/tableau/Airline%20Operations%20January%202025.twbx), which includes its data extract and images. View the screenshots of [Operations Overview](dashboard_screenshots/01-operations-overview.png), [Disruption Hotspots](dashboard_screenshots/02-disruption-hotspots.png), and [Delay Diagnostics](dashboard_screenshots/03-delay-diagnostics.png). The static figures earlier in this case study are separate SQL-analysis outputs. Published captures and local package integrity checks are recorded in [Tableau validation](../../docs/tableau_validation.md); structural checks do not assert native application reopen.
 
 The main limits are the single-month reporting scope, observational comparisons, and lack of passenger, financial, independent weather, or operational-log data. No measured business improvement or predictive performance is claimed.
 

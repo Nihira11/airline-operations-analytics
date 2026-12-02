@@ -1,4 +1,6 @@
-# Build the January Tableau dashboard
+# Tableau authoring guide
+
+The completed [annual release](https://public.tableau.com/app/profile/nihira.sharma/viz/AirlineOperations2025/01OperationsOverview) and [January pilot](https://public.tableau.com/app/profile/nihira.sharma/viz/AirlineOperationsJanuary2025/01OperationsOverview) use the same flight-level field contract. This guide preserves the original January build checkpoints. For annual results use `data/processed/2025/tableau_flights.csv` and the [publication validation](tableau_validation.md). The final causes chart displays minutes rather than shares, and the heatmap uses a rose-to-violet scale; these choices supersede the initial styling suggestions below.
 
 Build a new workbook yourself from the validated flight-level CSV. Complete one checkpoint at a time. A worksheet is one chart or number; a dashboard arranges several worksheets on one page. The finished workbook will have three dashboards: Overview, Hotspots, and Delay Diagnostics.
 
@@ -182,4 +184,4 @@ Test one airline first, then clear it. Test an origin and clear it. Combine filt
 
 Clear all filters and restore every unfiltered checkpoint above. Check a second population: UA has 60,668 eligible arrivals and an 82.37% on-time rate. Empty filter combinations must show unavailable/blank ratios rather than invented zero percentages. Check that category shares still sum to 100% when reported minutes exist, and that severity counts equal eligible arrivals in the same selected population.
 
-Save your workbook locally in `tableau/` and keep its extract with it, preferably as a packaged workbook for portability. Capture the three completed dashboards and one filtered view in `reports/2025-01/`. After you choose to publish, check the live Tableau Public view and add its actual link to the README and case study. Publication and screenshots are the remaining portfolio steps; none are claimed by the analytics verification script.
+Save your workbook locally in `tableau/` and keep its extract with it, preferably as a packaged workbook for portability. Capture the three completed dashboards and one filtered view in `reports/2025-01/`. After you choose to publish, check the live Tableau Public view and add its actual link to the README and case study. Both workbooks are now published and their screenshots are included; publication evidence is tracked separately from offline analytics verification in [Tableau validation](tableau_validation.md).

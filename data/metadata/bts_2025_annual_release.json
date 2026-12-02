@@ -1,0 +1,130 @@
+{
+  "period": "2025",
+  "verified_at_utc": "2026-10-22T15:04:47+00:00",
+  "analytics_status": "verified",
+  "scope": "Completed descriptive analytics; no prediction model or business-impact claim",
+  "source_rows": 7001619,
+  "source_warning_count": 9,
+  "analysis_exports": 11,
+  "validation": {
+    "accepted_data_and_code_hashes": "passed",
+    "analysis_and_export_hashes": "passed",
+    "monthly_provenance": "passed",
+    "screenshot_provenance": "passed",
+    "local_document_links": "passed",
+    "workbook_package_structure": "passed"
+  },
+  "quality_manifest_sha256": "cf996dc64e2ea30873a819f4058b474c37bb84b91358fa759a205748a4fdbdaf",
+  "analysis_manifest_sha256": "eac7b7d67a00f1bf9103f13a7b5307196ded2b03e1644cd5c7d723827157302b",
+  "publication_evidence": "data/metadata/tableau_public_validation.json",
+  "publication_status": "verified_with_presentation_notes",
+  "known_presentation_notes": [
+    "Daily cancellation axis fixed at 20% clips filtered maxima (AA 28.2041% on 2025-01-09).",
+    "Reported Delay Causes uses a manual category order; it does not dynamically rerank with filters.",
+    "Annual daily-chart ticks/grids are dense. Median title is truncated in native PNG export; P90 label can wrap when quantiles have decimals. Diagnostics contains aarivals/cuase typos."
+  ],
+  "packages": [
+    {
+      "path": "tableau/Airline Operations January 2025.twbx",
+      "bytes": 30125540,
+      "sha256": "83b407de3de3be0bb57ea531e463e328c3b9ef7669ef43bdb0f639edd8df2492",
+      "zip_crc": "passed",
+      "dashboards": [
+        "01 Operations Overview",
+        "02 Disruption Hotspots",
+        "03 Delay Diagnostics"
+      ],
+      "worksheets": 14,
+      "hyper_extracts": [
+        "Data/tableau-temp/#TableauTemp_0en7z0e0g4vm8c12u934h03citvx.hyper"
+      ],
+      "image_references": "resolved",
+      "native_application_reopen": "not_exercised_by_this_check"
+    },
+    {
+      "path": "tableau/Airline Operations 2025.twbx",
+      "bytes": 384476434,
+      "sha256": "2af014a26e8bcfcdbd23eda599984eec120164872f4f8b3aef19822764eb5641",
+      "zip_crc": "passed",
+      "dashboards": [
+        "01 Operations Overview",
+        "02 Disruption Hotspots",
+        "03 Delay Diagnostics"
+      ],
+      "worksheets": 14,
+      "hyper_extracts": [
+        "Data/tableau-temp/#TableauTemp_07i78w918ocmsz15fq9t31gva7az.hyper"
+      ],
+      "image_references": "resolved",
+      "native_application_reopen": "not_exercised_by_this_check"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "README.md",
+      "sha256": "c2839db86c1d70d0254707ce1596f17fa631fc52f66dd5ef52cf3eecca05eaa8",
+      "bytes": 4631
+    },
+    {
+      "path": "tableau/README.md",
+      "sha256": "6c063e6ef9abe439d0a1e21fd4c7c72d1467411e3de683f05710939bae49854b",
+      "bytes": 1545
+    },
+    {
+      "path": "docs/data_model.md",
+      "sha256": "138b5adb8b19b424ff352bfc7aea6527cabc763b7f2152a927a2f18e613fc0b6",
+      "bytes": 9993
+    },
+    {
+      "path": "docs/reproduce.md",
+      "sha256": "2c9204b0553cef42d458e5f93c03de0b3dc080170f40595daf31f6c203d3c81d",
+      "bytes": 6682
+    },
+    {
+      "path": "docs/tableau_guide.md",
+      "sha256": "57cb7a2647ca321e52c3b6658e3bdf0a29d8cc6fdb1302d9ae969a79496ca3de",
+      "bytes": 13007
+    },
+    {
+      "path": "docs/tableau_progress.md",
+      "sha256": "772c7984f97ac2fa4d33715d4e9c142298b03c5a37e3993a9c7f40c4b38d90b2",
+      "bytes": 1186
+    },
+    {
+      "path": "docs/tableau_validation.md",
+      "sha256": "3924e65c3223ccc3c29b829eb0c0fc3a6211763fb172c5fbf5c1014fceaa9f58",
+      "bytes": 5471
+    },
+    {
+      "path": "reports/2025/case_study.md",
+      "sha256": "0ffdc1f5bfcac46f5b6650824f13ef7b6b66488f1380855ea7c580c31c362b48",
+      "bytes": 6216
+    },
+    {
+      "path": "reports/2025-01/case_study.md",
+      "sha256": "1a3f953bb8927fdd5acfbca3bfce925a1a10cbd9ca68e8d8df9dd02f84b1b3a0",
+      "bytes": 8923
+    },
+    {
+      "path": "src/verify_year.py",
+      "sha256": "2548078f46c5791808f6784d995e3583fa5ecd6496257d89443ee7cb908ae287",
+      "bytes": 6970
+    },
+    {
+      "path": "tests/test_annual_analysis.py",
+      "sha256": "39ae0f7f930b61bd950fdde74e3ac1dca3a052e2159a3ab4b3550df9b561d1cc",
+      "bytes": 3183
+    },
+    {
+      "path": "data/metadata/tableau_screenshot_capture.json",
+      "sha256": "56d061370f410ab3f18b1824ea2cbcc9dad4196a2d11df9ee5484543d91fc968",
+      "bytes": 2708
+    },
+    {
+      "path": "data/metadata/tableau_public_validation.json",
+      "sha256": "838e70dd370b64c96d9f123c70da36a1a24eb150846dd538f3ee90de59804c3a",
+      "bytes": 5681
+    }
+  ],
+  "verification_boundary": "Offline hashes/structure do not rerun browser interactions or reopen Tableau Desktop."
+}

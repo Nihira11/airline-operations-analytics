@@ -3,6 +3,7 @@
 import json
 from pathlib import Path
 import re
+from urllib.parse import unquote
 
 from acquire_bts import ROOT, sha256, write_json
 
@@ -58,7 +59,7 @@ def verify():
         for target in re.findall(r"!?\[[^\]]*\]\(([^)]+)\)", path.read_text()):
             if "://" in target or target.startswith("#"):
                 continue
-            local = target.split("#", 1)[0]
+            local = unquote(target.strip("<>").split("#", 1)[0])
             if (path.parent / local).resolve() == (metadata / "bts_2025_01_release.json").resolve():
                 continue  # This verifier writes that linked artifact only after all checks pass.
             if local and not (path.parent / local).exists():
@@ -67,7 +68,7 @@ def verify():
                  ROOT / "src/run_january.py", ROOT / "src/verify_release.py", ROOT / "requirements-visuals.txt"]
     report = {
         "period": "2025-01", "analytics_status": "verified",
-        "complete_portfolio_release_status": "awaiting_user_tableau_dashboard_and_screenshots",
+        "complete_portfolio_release_status": "published; see separate Tableau validation evidence",
         "source_rows": quality["cleaned_rows"], "core_quality_checks": len(quality["quality_checks"]),
         "source_measurement_issues": len(quality["source_measurement_issues"]),
         "analysis_exports": len(analysis["exports"]),
@@ -77,7 +78,7 @@ def verify():
         "quality_manifest_sha256": sha256(metadata / "bts_2025_01_quality.json"),
         "artifacts": [{"path": str(path.relative_to(ROOT)), "sha256": sha256(path),
                        "bytes": path.stat().st_size} for path in artifacts],
-        "scope": "January descriptive analytics. Full-year data and prediction are deferred.",
+        "scope": "January descriptive analytics only. Annual dataset acceptance is tracked separately; prediction remains deferred.",
         "tableau": "User-managed; no native rendering, interaction, or publishing claim is made by this check.",
     }
     write_json(metadata / "bts_2025_01_release.json", report)
